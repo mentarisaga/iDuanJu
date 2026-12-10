@@ -1,0 +1,44 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "XVideos 官方站点。支持热榜/最新/本周热门/评分、关键词搜索、HLS+MP4 取流。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "xvideos.js",
+  "id": "com.idj.ext.xvideos",
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.5",
+  "name": "XVideos",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "www.xvideos.com",
+      "xvideos.com"
+    ],
+    "login": false,
+    "media": [
+      "xvideos.com",
+      "*.xvideos.com",
+      "*.xvideos-cdn.com",
+      "*.xhcdn.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.xvideos/manifest.json"
+  },
+  "version": "1.0.2"
+}

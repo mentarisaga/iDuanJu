@@ -1,0 +1,48 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "Hanime1.me 番剧向。最新上架、最多观看、本周/本月热门、最多收藏、搜索，MP4/HLS 取流。v1.0.2：修复封面不显示、播放线路打不开；简介首行固定带频道引流。站点有 Cloudflare，首次需在 App 里过验证。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "hanime1.js",
+  "id": "com.idj.ext.hanime1",
+  "language": [
+    "zh",
+    "ja"
+  ],
+  "minAppVersion": "1.5",
+  "name": "Hanime1",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "hanime1.me",
+      "www.hanime1.me",
+      "vdownload.hembed.com",
+      "*.hembed.com"
+    ],
+    "login": false,
+    "media": [
+      "hanime1.me",
+      "*.hanime1.me",
+      "vdownload.hembed.com",
+      "*.hembed.com",
+      "*.hanime.tv"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.hanime1/manifest.json"
+  },
+  "version": "1.0.4"
+}

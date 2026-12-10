@@ -1,0 +1,57 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\nKissJAV（kissjav.li）：最新更新、最多播放、今日最热、评分最高，另有 Korean Porn / Korean BJ / JAV 无码 / FC2PPV / MyFans / Voyeur 等分类，关键词搜索。取流是站点给的 MP4 直链，播放前会先自己探一次，探不通的线路不交出去。",
+  "entry": "kissjav.js",
+  "id": "com.idj.ext.kissjav",
+  "language": [
+    "zh",
+    "en",
+    "ja",
+    "ko"
+  ],
+  "minAppVersion": "1.5",
+  "name": "KissJAV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "kissjav.li",
+      "www.kissjav.li",
+      "tubegifs.com",
+      "*.tubegifs.com",
+      "wwww1.tubegifs.com",
+      "cdnhop.com",
+      "*.cdnhop.com",
+      "assets6.cdnhop.com"
+    ],
+    "login": false,
+    "media": [
+      "kissjav.li",
+      "www.kissjav.li",
+      "tubegifs.com",
+      "*.tubegifs.com",
+      "wwww1.tubegifs.com",
+      "cdnhop.com",
+      "*.cdnhop.com",
+      "assets6.cdnhop.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.kissjav/manifest.json"
+  },
+  "version": "1.0.3"
+}

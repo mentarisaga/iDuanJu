@@ -1,0 +1,85 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n柚子短剧 · 换源播放版 v2.0.1（播放失败修复）。列表/分类/搜索/详情/封面仍走柚子原站，播放自动换到能直接出流的源（黑桃短剧 → AI深夜短剧 → 汽水短剧），播放页会写明当前用的是哪个源、这个源有多少集。\n本版修复：①黑桃播放页要过年龄确认，某些手机上取不到地址（报「换源播放失败」）——现在播放页按多组请求头真试，取不到就绕开播放页，直接用详情页里的 CDN 目录地址拼出清单，照样能播；②主源失败时以前并不会真的换到别的源，现在会去另外两个源找同名剧并试播；③详情页会提示替代源只有几集、哪几集播不了。\n为什么要换源：柚子原站的片源带播放凭证门，清单和分片都要 eden_play 凭证，宿主播放器不带 Cookie，App 内点开就是黑屏或 403；替代源的清单和分片是公开直连的（汽水只卡清单，插件取回后转存公开地址再交给播放器）。",
+  "entry": "youzidj.js",
+  "id": "com.idj.bundled.youzidj",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "柚子短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "youzidj.com",
+      "*.youzidj.com",
+      "heitaodj.com",
+      "www.heitaodj.com",
+      "img.heitaodj.com",
+      "heitaodj.net",
+      "heitaodj.cc",
+      "heitaodj.tv",
+      "heitaodj.vip",
+      "heitaodj.xyz",
+      "heitaodj.top",
+      "heitaodj.info",
+      "heitaodj.site",
+      "heitaodj.co",
+      "heitaodj.app",
+      "noyboiwy.com",
+      "*.noyboiwy.com",
+      "qiyou-idx-z4k8.web.zaka.live",
+      "*.web.zaka.live",
+      "licefor.aisydj.cc",
+      "www.licefor.aisydj.cc"
+    ],
+    "login": false,
+    "media": [
+      "youzidj.com",
+      "*.youzidj.com",
+      "heitaodj.com",
+      "www.heitaodj.com",
+      "img.heitaodj.com",
+      "heitaodj.net",
+      "heitaodj.cc",
+      "heitaodj.tv",
+      "heitaodj.vip",
+      "heitaodj.xyz",
+      "heitaodj.top",
+      "heitaodj.info",
+      "heitaodj.site",
+      "heitaodj.co",
+      "heitaodj.app",
+      "*.heitaodj.com",
+      "djqiepian.app",
+      "play.djqiepian.app",
+      "vod.djqiepian.app",
+      "*.djqiepian.app",
+      "noyboiwy.com",
+      "*.noyboiwy.com",
+      "*.jsdets.cn",
+      "qiyou-idx-z4k8.web.zaka.live",
+      "*.web.zaka.live",
+      "licefor.aisydj.cc",
+      "www.licefor.aisydj.cc"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.youzidj/manifest.json"
+  },
+  "version": "2.0.1"
+}

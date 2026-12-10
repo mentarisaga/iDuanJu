@@ -1,0 +1,54 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play",
+    "accountProfile"
+  ],
+  "description": "91Porn 视频列表、分类、搜索、详情与播放地址解析。",
+  "entry": "91porn.js",
+  "id": "com.idj.bundled.91porn",
+  "language": [
+    "zh"
+  ],
+  "loginUrl": "https://91porn.com/login.php",
+  "minAppVersion": "1.5",
+  "name": "91Porn",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "91porn.com",
+      "*.91porn.com",
+      "la.btc620.com",
+      "*.btc620.com",
+      "*.91p52.com",
+      "*.killcovid2021.com",
+      "*.rsc.cdn77.org"
+    ],
+    "login": true,
+    "media": [
+      "91porn.com",
+      "*.91porn.com",
+      "la.btc620.com",
+      "*.btc620.com",
+      "*.91p52.com",
+      "*.killcovid2021.com",
+      "*.rsc.cdn77.org"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.91porn/manifest.json"
+  },
+  "version": "1.0.20"
+}

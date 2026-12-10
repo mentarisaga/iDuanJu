@@ -1,0 +1,65 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "野果短剧(yeguodj 系列):主题/设定/背景/时间/推荐筛选,关键词搜索;接口响应自带加密,插件内解开直取 m3u8。列表与详情封面走宿主原生 AES 解密，不再逐条补全；弹幕已接官方接口；分集编号改为纯数字传输,兼容宿主截断/改写,播放多路自校准(映射表→剧号/集号→分集重拉→剧名找回),失败直说原因。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "yeguo.js",
+  "id": "com.idj.ext.yeguo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "野果",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "attract.vgbyziuz.cc",
+      "as.vgbyziuz.cc",
+      "anyway.vgbyziuz.cc",
+      "analyze.buxefaex.cc",
+      "*.vgbyziuz.cc",
+      "*.buxefaex.cc",
+      "*.fzchosdi.cc",
+      "*.lwblvxvy.cc",
+      "yeguodj.com",
+      "www.yeguodj.com",
+      "ygdj15.com",
+      "www.ygdj15.com",
+      "ygdj7.com",
+      "www.ygdj7.com",
+      "*.ldlmkzcq.cc",
+      "op.orwebn.cn",
+      "*.orwebn.cn"
+    ],
+    "login": false,
+    "media": [
+      "*.micgqv.cn",
+      "*.mkimfs.cn",
+      "*.biacea.cn",
+      "*.vgbyziuz.cc",
+      "*.buxefaex.cc",
+      "*.ldlmkzcq.cc",
+      "op.orwebn.cn",
+      "*.orwebn.cn",
+      "*.vojggi.cn",
+      "*.nsxxlj.cn"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.yeguo/manifest.json"
+  },
+  "version": "1.2.10"
+}

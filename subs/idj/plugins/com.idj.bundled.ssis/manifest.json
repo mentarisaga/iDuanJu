@@ -1,0 +1,54 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\nSSIS1（ssis1.cc）：JAV 成人视频分享站，全站 7105 部，每日更新，24 条/页。\n\n播放：详情页单集，点即播；播放地址是详情页给的 myavimg.top 真 m3u8（VOD，METHOD=NONE，分片绝对地址，4 部抽查都在 2609.senlin2026.com）。封面 1028.slp261028.top 真 JPEG。\n\n站点特点：全站 HTML 是 XOR 加密的（密钥 InkWave@2026#!），真数据在 window.__INITIAL_DATA__ 里；插件用纯 JS 解密（QuickJS 无 atob/Buffer/TextDecoder）。站前有 Cloudflare，manifest 开 cloudflare=true。\n\nv1.0.0：首版。首页最新、42 个分类（/genres 两页全量）、中文搜索（可翻页）。",
+  "entry": "ssis.js",
+  "id": "com.idj.bundled.ssis",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "SSIS1",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "ssis1.cc",
+      "*.ssis1.cc",
+      "1028.slp261028.top",
+      "*.slp261028.top",
+      "myavimg.top",
+      "*.myavimg.top",
+      "senlin2026.com",
+      "*.senlin2026.com"
+    ],
+    "login": false,
+    "media": [
+      "ssis1.cc",
+      "*.ssis1.cc",
+      "1028.slp261028.top",
+      "*.slp261028.top",
+      "myavimg.top",
+      "*.myavimg.top",
+      "senlin2026.com",
+      "*.senlin2026.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.ssis/manifest.json"
+  },
+  "version": "1.0.0"
+}

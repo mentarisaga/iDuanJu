@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "AiPorn（aipornx.cc）。7 个分类与原 py 1:1，HTML 抓取列表/详情，播放走 huangguo.php 接口取 HLS 直链或站内媒体代理。由内置 py 蜘蛛改写。",
+  "entry": "aipornx.js",
+  "id": "com.idj.ext.aipornx",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "AiPorn",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "www.aipornx.cc",
+      "aipornx.cc"
+    ],
+    "login": false,
+    "media": [
+      "media.hgpicimg.cc",
+      "www.aipornx.cc",
+      "aipornx.cc"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aipornx/manifest.json"
+  },
+  "version": "1.0.1"
+}

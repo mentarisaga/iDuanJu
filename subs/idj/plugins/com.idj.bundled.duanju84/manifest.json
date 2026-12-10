@@ -1,0 +1,63 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "短剧巴士：最新/推荐/男频/女频；详情 /duanju/{id}.html；播放页 player_aaaa 取 m3u8（流 CDN 只认中国 IP，须挂回国梯子）。",
+  "entry": "duanju84.js",
+  "id": "com.idj.bundled.duanju84",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "短剧巴士",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "duanju84.com",
+      "www.duanju84.com",
+      "p.bfp261112.com",
+      "*.bfp261112.com",
+      "v.baofeng9.com",
+      "*.baofeng9.com",
+      "s3.bfllvip.com",
+      "*.bfllvip.com",
+      "bfeng11.com",
+      "*.bfeng11.com",
+      "c1.7bbffvip.com",
+      "*.7bbffvip.com",
+      "c1.rrcdnbf3.com",
+      "*.rrcdnbf3.com"
+    ],
+    "login": false,
+    "media": [
+      "v.baofeng9.com",
+      "*.baofeng9.com",
+      "s3.bfllvip.com",
+      "*.bfllvip.com",
+      "bfeng11.com",
+      "*.bfeng11.com",
+      "p.bfp261112.com",
+      "*.bfp261112.com",
+      "c1.7bbffvip.com",
+      "*.7bbffvip.com",
+      "c1.rrcdnbf3.com",
+      "*.rrcdnbf3.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.duanju84/manifest.json"
+  },
+  "version": "1.0.1"
+}

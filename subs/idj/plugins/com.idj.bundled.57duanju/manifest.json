@@ -1,0 +1,44 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "57短剧：合集 /dramas/{数字}/，单集 /events/{数字}/。",
+  "entry": "57duanju.js",
+  "id": "com.idj.bundled.57duanju",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "57短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "57duanju.org",
+      "*.57duanju.org",
+      "s.chigua.media",
+      "*.chigua.media"
+    ],
+    "login": false,
+    "media": [
+      "s.chigua.media",
+      "*.57duanju.org",
+      "*.megafile.media"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.57duanju/manifest.json"
+  },
+  "version": "1.0.11"
+}

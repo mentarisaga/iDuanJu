@@ -1,0 +1,43 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "糖心Vlog：成人影片库（1730 部）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 Referer；封面 hash 与 m3u8 hash 相同可回落拼出）。",
+  "entry": "tangxin.js",
+  "id": "com.idj.bundled.tangxin",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "糖心Vlog",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "tangxinvlog.pro",
+      "*.tangxinvlog.pro"
+    ],
+    "login": false,
+    "media": [
+      "t.5gcdn.xyz",
+      "*.5gcdn.xyz",
+      "tangxinvlog.pro",
+      "*.tangxinvlog.pro"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.tangxin/manifest.json"
+  },
+  "version": "1.0.1"
+}

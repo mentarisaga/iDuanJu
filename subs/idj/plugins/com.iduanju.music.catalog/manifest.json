@@ -1,0 +1,61 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "search",
+    "charts",
+    "playlists",
+    "playlistDetail",
+    "lyrics",
+    "play"
+  ],
+  "description": "免登录聚合网易云/QQ/酷狗/汽水四平台搜歌、热榜、推荐歌单与歌词，专为搭配洛雪自定义音源（.js）播放无损直链而设计",
+  "entry": "music-catalog.js",
+  "id": "com.iduanju.music.catalog",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "全平台音乐目录（洛雪伴侣）",
+  "permissions": {
+    "http": [
+      "music.163.com",
+      "u.y.qq.com",
+      "c.y.qq.com",
+      "mobilecdn.kugou.com",
+      "mobilecdnbj.kugou.com",
+      "lyrics.kugou.com",
+      "beta-luna.douyin.com",
+      "music.douyin.com"
+    ],
+    "login": false,
+    "media": [
+      "*.music.126.net",
+      "*.126.net",
+      "y.gtimg.cn",
+      "*.gtimg.cn",
+      "*.qpic.cn",
+      "*.kugou.com",
+      "*.kgimg.com",
+      "*.kugou.net",
+      "*.douyinpic.com",
+      "*.douyinvod.com",
+      "*.byteimg.com",
+      "*.ibyteimg.com",
+      "*.pstatp.com",
+      "*.snssdk.com",
+      "*.tiktokcdn.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "music",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.catalog/manifest.json"
+  },
+  "version": "1.0.1"
+}

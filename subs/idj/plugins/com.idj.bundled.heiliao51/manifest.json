@@ -1,0 +1,60 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "51黑料网：今日黑料 / 必吃热瓜 / 网红黑料 / 明星黑料等 13 个分类，关键词搜索与翻页；详情页直取 HLS 播放地址，封面走镜像。",
+  "entry": "heiliao51.js",
+  "id": "com.idj.bundled.heiliao51",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "51黑料",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "jgecz1.laskxwwk.cc",
+      "jgecz2.laskxwwk.cc",
+      "jgecz3.laskxwwk.cc",
+      "d1csx7olm8mwg9.cloudfront.net",
+      "51hlws.com",
+      "pic.mmgbaa.cn",
+      "*.mmgbaa.cn",
+      "imgpublic.ycomesc.live",
+      "hls.ohjzmm.cn",
+      "*.ohjzmm.cn",
+      "tx.doudou520.online"
+    ],
+    "login": false,
+    "media": [
+      "jgecz1.laskxwwk.cc",
+      "jgecz2.laskxwwk.cc",
+      "jgecz3.laskxwwk.cc",
+      "d1csx7olm8mwg9.cloudfront.net",
+      "51hlws.com",
+      "pic.mmgbaa.cn",
+      "*.mmgbaa.cn",
+      "imgpublic.ycomesc.live",
+      "hls.ohjzmm.cn",
+      "*.ohjzmm.cn",
+      "tx.doudou520.online"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.heiliao51/manifest.json"
+  },
+  "version": "1.0.0"
+}

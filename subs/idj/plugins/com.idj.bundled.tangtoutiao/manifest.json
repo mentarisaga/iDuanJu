@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "汤头条：成人视频站，主播/女优分类 144 个，关键词搜索与翻页；详情页直取 HLS 播放地址（AES-128，播放器自取密钥）。",
+  "entry": "tangtoutiao.js",
+  "id": "com.idj.bundled.tangtoutiao",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "汤头条",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "m.tangttiao.cc",
+      "*.sxtmo.com"
+    ],
+    "login": false,
+    "media": [
+      "*.sxtmo.com",
+      "*.cloudfront.net"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.tangtoutiao/manifest.json"
+  },
+  "version": "1.0.0"
+}

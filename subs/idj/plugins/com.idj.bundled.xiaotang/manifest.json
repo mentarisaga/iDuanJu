@@ -1,0 +1,48 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "小唐短剧（bikamanhuaapp.com）：最新/排行榜/全部视频/26 个题材分类，关键词搜索；详情选集直取每集 m3u8（AES-128 HLS）。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "xiaotang.js",
+  "id": "com.idj.bundled.xiaotang",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "小唐短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "bikamanhuaapp.com",
+      "www.bikamanhuaapp.com",
+      "cdn.kubokjcdn.com",
+      "*.kubokjcdn.com",
+      "dbsegppl939ic.cloudfront.net"
+    ],
+    "login": false,
+    "media": [
+      "bikamanhuaapp.com",
+      "www.bikamanhuaapp.com",
+      "cdn.kubokjcdn.com",
+      "*.kubokjcdn.com",
+      "dbsegppl939ic.cloudfront.net"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xiaotang/manifest.json"
+  },
+  "version": "1.0.1"
+}

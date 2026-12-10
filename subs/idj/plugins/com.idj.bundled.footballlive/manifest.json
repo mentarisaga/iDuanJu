@@ -1,0 +1,87 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play",
+    "getMatches",
+    "matchEvent",
+    "getChannels",
+    "resolve",
+    "getStatus"
+  ],
+  "description": "转自Eric仓库，源码未动；仅修四处（88 开球时间适配；列表/详情封面取主队队徽；列表/详情显示比赛开始与预计结束时间；列表过滤过期直播场）",
+  "entry": "footballlive.js",
+  "id": "com.idj.bundled.footballlive",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "足球直播",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "88kanqiu.cx",
+      "www.88kanqiu.cx",
+      "play.sportsteam356.com",
+      "play.sportsteam368.com",
+      "m.sportsteam53.com",
+      "m.jw1104.com",
+      "play.jgdhds.com",
+      "im-imgs-bucket.oss-accelerate.aliyuncs.com",
+      "worldcup26.ir"
+    ],
+    "login": false,
+    "media": [
+      "worldcup26.ir",
+      "*.ooo0ooo.top",
+      "rtmpcdn.com",
+      "www.rtmpcdn.com",
+      "spl.tiyucdn.com",
+      "hls.szsummer.cn",
+      "hlsz.yjjcfw.com",
+      "play.aarray.cn",
+      "pul-tenm.gkykp.com",
+      "*.71edge.com",
+      "*.njscwh.com",
+      "*.hztx2020.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [
+    {
+      "default": "跟随旧设置",
+      "key": "jrsEnabled",
+      "name": "JRS 线路",
+      "options": [
+        "跟随旧设置",
+        "开启",
+        "关闭"
+      ],
+      "type": "select"
+    },
+    {
+      "default": "跟随旧设置",
+      "key": "source88Enabled",
+      "name": "88 线路",
+      "options": [
+        "跟随旧设置",
+        "开启",
+        "关闭"
+      ],
+      "type": "select"
+    }
+  ],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.footballlive/manifest.json"
+  },
+  "version": "1.0.3"
+}

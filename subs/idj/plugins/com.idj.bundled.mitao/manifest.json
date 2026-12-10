@@ -1,0 +1,45 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "蜜桃视频（honeypeach.cc 自研 API + HMAC 签名；8 个模块 70 个分类，直播/短剧/视频/动漫/黑料/HBO；播放票据直链 HLS）",
+  "entry": "mitao.js",
+  "id": "com.idj.bundled.mitao",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "蜜桃视频",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "honeypeach.cc",
+      "*.honeypeach.cc",
+      "static-proxy.strpst.com",
+      "*.static-proxy.strpst.com"
+    ],
+    "login": false,
+    "media": [
+      "honeypeach.cc",
+      "*.honeypeach.cc",
+      "static-proxy.strpst.com",
+      "*.static-proxy.strpst.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.mitao/manifest.json"
+  },
+  "version": "1.0.2"
+}

@@ -1,0 +1,48 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "detail",
+    "play",
+    "search"
+  ],
+  "description": "南瓜影视（nangua1.tv）：电影/电视剧/综艺/动漫/短剧/纪录片/体育/华人/音乐/游戏",
+  "entry": "hudie.js",
+  "id": "com.idj.bundled.hudie",
+  "minAppVersion": "1.5",
+  "name": "南瓜影视",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "nangua1.tv",
+      "api.apinangua.com",
+      "nangua-tv-media.oss-cn-hongkong.aliyuncs.com",
+      "vip.dytt-kan.com",
+      "play.dyttzyv.com",
+      "super.ffzy-online6.com",
+      "*.jimxtc.com"
+    ],
+    "login": false,
+    "media": [
+      "nangua1.tv",
+      "api.apinangua.com",
+      "nangua-tv-media.oss-cn-hongkong.aliyuncs.com",
+      "vip.dytt-kan.com",
+      "play.dyttzyv.com",
+      "super.ffzy-online6.com",
+      "*.jimxtc.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hudie/manifest.json"
+  },
+  "version": "1.0.1"
+}

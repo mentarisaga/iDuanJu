@@ -1,0 +1,41 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "七猫短剧（JSON 接口站，公开接口无需登录）。12 个分类与原内置蜘蛛导航 1:1（热门榜/最新上线/全部短剧/魔改愿望榜 + /categories 动态线路 8 条），列表走 /browse 分页、详情走 /dramas。VIP 处置：原蜘蛛靠媒体 key 拼造付费集地址绕过金币/VIP 付费墙，本插件不复刻拼造——只提供接口本身下发 seoContentUrl 的免费集，付费集不给址、列表与详情如实标注免费集数。由内置 jar 蜘蛛 ZakaQmdjAmns 改写。",
+  "entry": "qmdj.js",
+  "id": "com.idj.ext.qmdj",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "七猫短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "7maoduanju.com"
+    ],
+    "login": false,
+    "media": [
+      "7maoduanju.com",
+      "7cat-media.bedfpk.cn",
+      "7cat-pic.bedfpk.cn"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.qmdj/manifest.json"
+  },
+  "version": "1.0.1"
+}

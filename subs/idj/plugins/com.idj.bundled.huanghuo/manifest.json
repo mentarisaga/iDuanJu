@@ -1,0 +1,43 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "黄火短剧：AI 成人短剧/漫剧/成人视频，列表/分类/搜索/选集，播放走站内 HLS 直链。",
+  "entry": "huanghuo.js",
+  "id": "com.idj.bundled.huanghuo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "黄火短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "huanghuo.ai",
+      "*.jsdets.cn",
+      "hhcover.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "huanghuo.ai",
+      "*.jsdets.cn",
+      "hhcover.web.zaka.live"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.huanghuo/manifest.json"
+  },
+  "version": "1.0.3"
+}

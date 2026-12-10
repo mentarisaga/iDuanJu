@@ -1,0 +1,43 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "591AV（591av.ws，KVS 模板 HTML 站）。分类与站导航 1:1：最新更新+33 个分类（原 jar 蜘蛛 ZakaKvsAmns 静态表 24 个与站现行 /categories/ 全表并集，含站点新增 9 个）+搜索热榜；列表 /new/<页>/、分类 /categories/<slug>/<页>/、搜索 /search/?q=&page= 正则解卡；详情页 var stream 的 jmpres m3u8 直取（302 跳旋转 CDN 由播放器跟随），<source>/mp4 兜底照原蜘蛛。由内置 jar 蜘蛛 ZakaKvsAmns 的 591av 分支改写。 v1.0.1：manifest 域名清单补入流媒体旋转 CDN 池 *.vcjuligi.com（jmpres m3u8 经 302 跳转后的清单/分片/密钥实际落点，两次实测均为该后缀随机子域；原清单只有 591av.ws 与图床 *.vcwinford.cc，播放器跟随跳转后取分片可能被域名清单拦截）",
+  "entry": "591av.js",
+  "id": "com.idj.ext.591av",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "591AV",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "591av.ws",
+      "*.vcwinford.cc",
+      "*.vcjuligi.com"
+    ],
+    "login": false,
+    "media": [
+      "591av.ws",
+      "*.vcwinford.cc",
+      "*.vcjuligi.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.591av/manifest.json"
+  },
+  "version": "1.0.2"
+}

@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "伊人AV（yiren234.cc）。分类与原 py 蜘蛛 1:1（动态解析 /categories，失败时静态表兜底），播放为详情页 JSON-LD VideoObject 的 contentUrl 直链，master 清单在 play 内预解析到子清单。由内置 py 蜘蛛改写。",
+  "entry": "yiren.js",
+  "id": "com.idj.ext.yiren",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "伊人AV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "yiren234.cc"
+    ],
+    "login": false,
+    "media": [
+      "1111.slp261111.top",
+      "*.slp261111.top",
+      "2609.senlin2026.com",
+      "*.senlin2026.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.yiren/manifest.json"
+  },
+  "version": "1.0.0"
+}

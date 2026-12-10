@@ -1,0 +1,63 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "play",
+    "search",
+    "charts",
+    "lyrics",
+    "accountProfile",
+    "accountLogout"
+  ],
+  "description": "酷狗音乐外部插件：搜歌、官方榜单、精准歌词、网页登录与音频解析",
+  "entry": "music-kugou.js",
+  "id": "com.iduanju.music.kugou",
+  "language": [
+    "zh"
+  ],
+  "loginUrl": "https://www.kugou.com/",
+  "minAppVersion": "1.6",
+  "name": "酷狗音乐",
+  "permissions": {
+    "cookieShare": [
+      {
+        "from": "www.kugou.com",
+        "names": [
+          "t",
+          "KugooID",
+          "kg_mid",
+          "kg_dfid"
+        ],
+        "to": [
+          "wwwapi.kugou.com",
+          "m.kugou.com"
+        ]
+      }
+    ],
+    "http": [
+      "www.kugou.com",
+      "m.kugou.com",
+      "mobilecdn.kugou.com",
+      "mobilecdnbj.kugou.com",
+      "lyrics.kugou.com",
+      "wwwapi.kugou.com"
+    ],
+    "login": true,
+    "media": [
+      "*.kugou.com",
+      "*.kgimg.com",
+      "*.kugou.net"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "music",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.kugou/manifest.json"
+  },
+  "version": "1.0.0"
+}

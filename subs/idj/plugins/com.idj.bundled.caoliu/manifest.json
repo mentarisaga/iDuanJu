@@ -1,0 +1,46 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "草榴社区视频（苹果 CMS，15 个分类+13 个子分类，列表/详情/搜索/播放；ge_js_validator 验证由插件自动过）",
+  "entry": "caoliu.js",
+  "id": "com.idj.bundled.caoliu",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "草榴社区",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "caoliu28.cc",
+      "*.caoliu28.cc"
+    ],
+    "login": false,
+    "media": [
+      "caoliu28.cc",
+      "*.caoliu28.cc",
+      "cdnsjp.jhtu168.top",
+      "*.jhtu168.top",
+      "fqjpg12.top",
+      "video.sjpcdnsjp.top",
+      "*.sjpcdnsjp.top"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.caoliu/manifest.json"
+  },
+  "version": "1.0.1"
+}

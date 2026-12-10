@@ -1,0 +1,44 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "SOOP 短视频（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "entry": "hp-soop-shortvideo.js",
+  "id": "com.iduanju.hp.soop-shortvideo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "SOOP",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "*.sooplive.co.kr",
+      "*.sooplive.com",
+      "sooplive.co.kr",
+      "sooplive.com"
+    ],
+    "media": [
+      "*.sooplive.co.kr",
+      "*.sooplive.com",
+      "sooplive.co.kr",
+      "sooplive.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "shortdrama",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.soop-shortvideo/manifest.json"
+  },
+  "version": "1.0.1"
+}

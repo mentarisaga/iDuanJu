@@ -1,0 +1,58 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "黑料不打烊（hl365.com）。分类与站点导航 1:1 共 23 类（今日看料/优选投放/每日大赛/AI短剧/每日热瓜/黑料大事/热门吃瓜/反差女神/学院热瓜/网红吃瓜/撸友看片/海角乱伦/黑料杂谈/探花大全/网黄专辑/明星吃瓜/av解说/原创投稿/性爱技巧/偷拍盗摄/官场秘闻/禁播动漫/PMV混剪）。Typecho 博客 HTML 解析列表，详情页 DPlayer 配置直取 m3u8（含加密地址 AES 解密兜底，同内置 jar 蜘蛛），play 内主清单预解析到子清单。由内置 jar 蜘蛛 ZakaHl365Amns 改写。",
+  "entry": "hl365.js",
+  "id": "com.idj.ext.hl365",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "黑料不打烊",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "hl365.com",
+      "boat.rhemepsy.cc",
+      "rhemepsy.cc",
+      "absence.egiaajsd.cc",
+      "pic.vojggi.cn",
+      "*.vojggi.cn"
+    ],
+    "login": false,
+    "media": [
+      "hl365.com",
+      "pic.biacea.cn",
+      "*.biacea.cn",
+      "op.micgqv.cn",
+      "*.micgqv.cn",
+      "op.rfcbyf.cn",
+      "*.rfcbyf.cn",
+      "op.orwebn.cn",
+      "*.orwebn.cn",
+      "op.qzorxf.cn",
+      "*.qzorxf.cn",
+      "qw.mkimfs.cn",
+      "*.mkimfs.cn",
+      "pic.vojggi.cn",
+      "*.vojggi.cn"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.hl365/manifest.json"
+  },
+  "version": "1.0.1"
+}

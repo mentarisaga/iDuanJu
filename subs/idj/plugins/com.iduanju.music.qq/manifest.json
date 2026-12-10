@@ -1,0 +1,71 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "play",
+    "search",
+    "charts",
+    "playlists",
+    "playlistDetail",
+    "lyrics",
+    "accountProfile",
+    "accountLogout"
+  ],
+  "description": "QQ 音乐外部插件：搜歌、官方榜单、推荐歌单、歌词翻译、网页登录与音频解析",
+  "entry": "music-qq.js",
+  "id": "com.iduanju.music.qq",
+  "language": [
+    "zh"
+  ],
+  "loginUrl": "https://y.qq.com/",
+  "minAppVersion": "1.6",
+  "name": "QQ 音乐",
+  "permissions": {
+    "cookieShare": [
+      {
+        "from": "y.qq.com",
+        "names": [
+          "uin",
+          "qm_keyst",
+          "qqmusic_key",
+          "p_uin",
+          "wxuin",
+          "euin",
+          "psrf_qqopenid"
+        ],
+        "to": [
+          "c.y.qq.com",
+          "u.y.qq.com",
+          "i.y.qq.com"
+        ]
+      }
+    ],
+    "http": [
+      "y.qq.com",
+      "c.y.qq.com",
+      "u.y.qq.com",
+      "i.y.qq.com"
+    ],
+    "login": true,
+    "media": [
+      "*.stream.qqmusic.qq.com",
+      "dl.stream.qqmusic.qq.com",
+      "isure.stream.qqmusic.qq.com",
+      "y.gtimg.cn",
+      "*.gtimg.cn",
+      "*.qpic.cn",
+      "*.qq.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "music",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.qq/manifest.json"
+  },
+  "version": "1.0.1"
+}

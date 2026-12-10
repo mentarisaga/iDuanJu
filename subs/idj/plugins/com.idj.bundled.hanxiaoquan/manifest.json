@@ -1,0 +1,60 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "韩小圈：韩剧/韩国电影/韩国综艺/韩国动漫，走 www.jennyhow.com 纯 HTML 抓取，分类、搜索、详情分集、播放。",
+  "entry": "hanxiaoquan.js",
+  "id": "com.idj.bundled.hanxiaoquan",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "韩小圈",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "www.jennyhow.com",
+      "jennyhow.com",
+      "*.yzzyimg.online",
+      "*.lzzyimg.com",
+      "viptulz.com",
+      "*.viptulz.com",
+      "*.lzipic.com",
+      "*.lzp261118.com",
+      "*.lztutu.com",
+      "*.liangzipic.com",
+      "*.doubanio.com"
+    ],
+    "login": false,
+    "media": [
+      "jennyhow.com",
+      "*.jennyhow.com",
+      "*.yzzyimg.online",
+      "*.lzzyimg.com",
+      "viptulz.com",
+      "*.viptulz.com",
+      "*.lzipic.com",
+      "*.lzp261118.com",
+      "*.lztutu.com",
+      "*.liangzipic.com",
+      "*.doubanio.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hanxiaoquan/manifest.json"
+  },
+  "version": "1.0.2"
+}

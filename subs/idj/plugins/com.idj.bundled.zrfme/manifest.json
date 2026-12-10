@@ -1,0 +1,75 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "ZRF聚合（wme.pp.ua）：虎牙、哔哩哔哩、抖音、快手、网易CC、SOOP、YY、斗鱼八平台直播聚合，免登录直连",
+  "entry": "zrfme.js",
+  "id": "com.idj.bundled.zrfme",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "ZRF聚合",
+  "permissions": {
+    "http": [
+      "wme.pp.ua",
+      "live-api.zrfme.com",
+      "live-api2.zrfme.com",
+      "*.hdslb.com",
+      "*.msstatic.com",
+      "*.douyinpic.com",
+      "*.yximgs.com",
+      "*.netease.com",
+      "*.sooplive.com",
+      "*.sooplive.co.kr",
+      "*.yy.com",
+      "*.bs2dl.yy.com",
+      "*.bs2cdn.yy.com",
+      "*.yystatic.com",
+      "*.bilivideo.com",
+      "*.huya.com",
+      "*.douyincdn.com",
+      "*.douyu.com",
+      "*.douyucdn.cn",
+      "api.live.bilibili.com"
+    ],
+    "media": [
+      "wme.pp.ua",
+      "live-api.zrfme.com",
+      "live-api2.zrfme.com",
+      "*.hdslb.com",
+      "*.msstatic.com",
+      "*.douyinpic.com",
+      "*.yximgs.com",
+      "*.netease.com",
+      "*.sooplive.com",
+      "*.sooplive.co.kr",
+      "*.yy.com",
+      "*.bs2dl.yy.com",
+      "*.bs2cdn.yy.com",
+      "*.yystatic.com",
+      "*.bilivideo.com",
+      "*.huya.com",
+      "*.douyincdn.com",
+      "*.douyu.com",
+      "*.douyucdn.cn",
+      "api.live.bilibili.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.zrfme/manifest.json"
+  },
+  "version": "1.0.5"
+}

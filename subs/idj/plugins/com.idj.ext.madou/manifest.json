@@ -1,0 +1,51 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "麻豆社国产传媒聚合。麻豆传媒/番外篇/导演系列、天美、星空无限、精东、果冻、蜜桃、皇家华人、大象、兔子先生、91制片厂、猫爪、PsychoPornTW；关键词搜索；取出 HLS 直链。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "madou.js",
+  "id": "com.idj.ext.madou",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "麻豆社",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "madou.club",
+      "www.madou.club",
+      "dash.madou.club",
+      "idjrelay.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "idjrelay.web.zaka.live",
+      "madou.club",
+      "*.madou.club",
+      "*.akamaized.net",
+      "*.cloudfront.net",
+      "*.fastly.net",
+      "*.b-cdn.net",
+      "*.bunnycdn.com",
+      "*.cdn77.org"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.madou/manifest.json"
+  },
+  "version": "1.0.10"
+}

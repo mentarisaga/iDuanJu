@@ -1,0 +1,55 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "91短剧：详情 /{分类}/{数字ID}-{拼音slug}/，集数 详情URL+{集数}/；主站不通自动切官方镜像（222.nrmrpjvcz.cc 等）。",
+  "entry": "91duanju.js",
+  "id": "com.idj.bundled.91duanju",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "91短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "91crdjai.com",
+      "*.91crdjai.com",
+      "pic.qnlycc.cn",
+      "222.nrmrpjvcz.cc",
+      "91crdj.co",
+      "crdj.net",
+      "aicrdj10.com",
+      "91crdjai.pages.dev",
+      "91crdj.net"
+    ],
+    "login": false,
+    "media": [
+      "pic.qnlycc.cn",
+      "*.91crdjai.com",
+      "*.tjyyjk.cn",
+      "222.nrmrpjvcz.cc",
+      "91crdj.co",
+      "crdj.net",
+      "aicrdj10.com",
+      "91crdjai.pages.dev",
+      "91crdj.net"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.91duanju/manifest.json"
+  },
+  "version": "1.0.15"
+}

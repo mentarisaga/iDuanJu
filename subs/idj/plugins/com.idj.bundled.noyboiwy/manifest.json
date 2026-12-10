@@ -1,0 +1,46 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n汽水短剧：详情 /drama/{uuid}，集数 /drama/{uuid}/{集数}，分类/搜索/首页均可浏览。\nv1.0.8 根治 HTTP 428：站点播放清单要登录态 Cookie，播放器本身不带；插件取到清单后转存公开地址再播，播放器不再需要凭证，分片仍直连官方 CDN。\nv1.0.9 修好封面：站点封面是加密 .bnc，宿主图片加载器拿到是乱码所以一直占位图。现改为读已解密的公开封面（全站 3759 部已全部收录），列表/分类/搜索/详情都有图。",
+  "entry": "noyboiwy.js",
+  "id": "com.idj.bundled.noyboiwy",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "汽水短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "noyboiwy.com",
+      "*.noyboiwy.com",
+      "qiyou-idx-z4k8.web.zaka.live",
+      "*.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "noyboiwy.com",
+      "*.noyboiwy.com",
+      "*.jsdets.cn",
+      "qiyou-idx-z4k8.web.zaka.live",
+      "*.web.zaka.live"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.noyboiwy/manifest.json"
+  },
+  "version": "1.0.9"
+}

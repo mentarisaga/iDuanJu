@@ -1,0 +1,41 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "\n\n短剧one（duanju.one）：AI 短剧资源站，302 部作品，含小编推荐 / NTR / SM调教 / 凌辱 / 仙侠 / 古装 / 家庭 / 幻想 / 校园 / 职场等标签分类，支持搜索与分页。\n\n播放说明：站内分「免费」和「VIP/积分」两类。免费集走站方 /player/public-media 接口，直接拿到 cdn.duanju.one 的 mp4 直链（带时效签名 + Referer 校验，插件已处理）。\n\nVIP/积分集：站方不给未登录用户下发播放地址，点了会明确提示「需要 VIP 或积分购买」，不会白屏。详情页集数上标了（需VIP）。\n\nv1.0.1：修 play() 集号解析（v1.0.0 只读 a.id，真机上每一集都报 E_PARAM“这一集地址无效”）；7 个标签 slug 按站方实测改对（古装 Historical、女同 lesbian、家庭 Home、暗黑 dark-content、校园 school、职场 Workplace、露出 exposure-exhibitionism）。",
+  "entry": "duanjuone.js",
+  "id": "com.idj.ext.duanjuone",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "短剧one",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "duanju.one",
+      "cdn.duanju.one"
+    ],
+    "login": false,
+    "media": [
+      "duanju.one",
+      "cdn.duanju.one"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.duanjuone/manifest.json"
+  },
+  "version": "1.0.1"
+}

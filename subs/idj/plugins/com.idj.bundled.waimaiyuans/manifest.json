@@ -1,0 +1,73 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "外卖媛AV（5h6i7j8.waimaiyuans.sbs）：国产/日本/动漫 AV，MacCMS；站方详情页全站 500，详情/播放都走播放页 player_aaaa JSON 直取 m3u8（HLS AES-128）；3 个分类，搜索。",
+  "entry": "waimaiyuans.js",
+  "id": "com.idj.bundled.waimaiyuans",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "外卖媛AV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "5h6i7j8.waimaiyuans.sbs",
+      "*.waimaiyuans.sbs",
+      "jpxm3u8.com",
+      "*.jpxm3u8.com",
+      "jpts1.top",
+      "*.jpts1.top",
+      "98jpg1.vip",
+      "*.98jpg1.vip",
+      "qmjpg20.xyz",
+      "*.qmjpg20.xyz",
+      "jpxjpg11.top",
+      "*.jpxjpg11.top",
+      "jpxjpg10.top",
+      "*.jpxjpg10.top",
+      "jpxjpg4.top",
+      "*.jpxjpg4.top",
+      "jpgjingpinx1.top",
+      "*.jpgjingpinx1.top"
+    ],
+    "login": false,
+    "media": [
+      "5h6i7j8.waimaiyuans.sbs",
+      "*.waimaiyuans.sbs",
+      "jpxm3u8.com",
+      "*.jpxm3u8.com",
+      "jpts1.top",
+      "*.jpts1.top",
+      "98jpg1.vip",
+      "*.98jpg1.vip",
+      "qmjpg20.xyz",
+      "*.qmjpg20.xyz",
+      "jpxjpg11.top",
+      "*.jpxjpg11.top",
+      "jpxjpg10.top",
+      "*.jpxjpg10.top",
+      "jpxjpg4.top",
+      "*.jpxjpg4.top",
+      "jpgjingpinx1.top",
+      "*.jpgjingpinx1.top"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.waimaiyuans/manifest.json"
+  },
+  "version": "1.0.0"
+}

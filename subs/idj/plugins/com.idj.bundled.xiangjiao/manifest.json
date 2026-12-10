@@ -1,0 +1,48 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\n香蕉短剧（xjai1.com）：只收完全免费的剧。会员剧、金币剧、只免费第 1 集的混合剧一律不进列表，点开详情也会直接提示；免费按站点 charge_type 判断，全集可播。\n\n全站 8000+ 部，免费的约 1%，列表每页要往后多扫几页凑数，翻页会慢一点。\n\n取流：走站点带签名的 HLS 清单（AES-128），key 和分片都是绝对地址，播放器直连，不中转。封面：站点原图 1~5MB，列表扛不住，全部缩到 360 宽后托管。",
+  "entry": "xiangjiao.js",
+  "id": "com.idj.bundled.xiangjiao",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "香蕉短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "xjai1.com",
+      "www.xjai1.com",
+      "qiyou-idx-z4k8.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "xjai1.com",
+      "*.xjai1.com",
+      "mediacms.pyvtsq.cn",
+      "*.pyvtsq.cn",
+      "api.1ybox.com",
+      "*.1ybox.com",
+      "qiyou-idx-z4k8.web.zaka.live"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xiangjiao/manifest.json"
+  },
+  "version": "1.0.3"
+}

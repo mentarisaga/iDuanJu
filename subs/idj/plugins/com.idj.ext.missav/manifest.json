@@ -1,0 +1,52 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "MissAV 全站。多镜像自动探测（fans/media/ws/ai/live/mrst）。今日/本周/本月热门、中文字幕、无码流出、SIRO、麻豆、FC2、搜索，HLS 多码率取流。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "missav.js",
+  "id": "com.idj.ext.missav",
+  "language": [
+    "zh",
+    "ja",
+    "en"
+  ],
+  "minAppVersion": "1.5",
+  "name": "MissAV",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "missav.fans",
+      "missav.media",
+      "missav.ws",
+      "missav.ai",
+      "missav.live",
+      "missav.mrst.one",
+      "missav.mrst.cc"
+    ],
+    "login": false,
+    "media": [
+      "*.mrstcdn.store",
+      "mrstcdn.store",
+      "*.surrit.com",
+      "surrit.com",
+      "*.fourhoi.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.missav/manifest.json"
+  },
+  "version": "1.0.3"
+}

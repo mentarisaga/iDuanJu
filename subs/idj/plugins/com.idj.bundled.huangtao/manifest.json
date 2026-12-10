@@ -1,0 +1,47 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "黄桃短剧（huangtaodj.com）：成人向竖屏短剧，真人/AI短剧/AI漫剧/魔改；列表 /browse/（18 条/页，内容线/题材筛选），详情分集标免费/金币，播放 /play/<id>/<集>.m3u8 直链 HLS；金币集站方回 402，插件明说需金币解锁。",
+  "entry": "huangtao.js",
+  "id": "com.idj.bundled.huangtao",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "黄桃短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "huangtaodj.com",
+      "*.huangtaodj.com",
+      "*.cloudfront.net",
+      "htdjsp.com",
+      "*.htdjsp.com"
+    ],
+    "login": false,
+    "media": [
+      "huangtaodj.com",
+      "*.huangtaodj.com",
+      "*.cloudfront.net",
+      "htdjsp.com",
+      "*.htdjsp.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.huangtao/manifest.json"
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,78 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "detail",
+    "play",
+    "search"
+  ],
+  "description": "AVDB：JavDB 镜像最新榜 + GetAV 播放（1080P），123AV 搜索与兜底",
+  "entry": "avdb.js",
+  "id": "com.idj.bundled.avdb",
+  "minAppVersion": "1.5",
+  "name": "AVDB",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "jdforrepam.com",
+      "avdb.5569999.xyz",
+      "getav.me",
+      "getav.live",
+      "getav.co",
+      "getav.net",
+      "static.worldstatic.com",
+      "123av.com",
+      "icdn.123av.me",
+      "sadie-shop.site",
+      "*.softtruepath.site",
+      "*.boldpureheart.site",
+      "*.purewildspirit.site",
+      "*.calmtruepath.site",
+      "qiyou-idx-z4k8.web.zaka.live",
+      "*.hannah-store.site",
+      "*.deepcalmspace.site",
+      "*.softtrueheart.site",
+      "*.highpurepath.site",
+      "*.wildtrueforce.site",
+      "*.austin-blog.site",
+      "*.piper-store.site"
+    ],
+    "login": false,
+    "media": [
+      "jdforrepam.com",
+      "avdb.5569999.xyz",
+      "getav.me",
+      "getav.live",
+      "getav.co",
+      "getav.net",
+      "static.worldstatic.com",
+      "123av.com",
+      "icdn.123av.me",
+      "sadie-shop.site",
+      "*.softtruepath.site",
+      "*.boldpureheart.site",
+      "*.purewildspirit.site",
+      "*.calmtruepath.site",
+      "qiyou-idx-z4k8.web.zaka.live",
+      "*.hannah-store.site",
+      "*.deepcalmspace.site",
+      "*.softtrueheart.site",
+      "*.highpurepath.site",
+      "*.wildtrueforce.site",
+      "*.austin-blog.site",
+      "*.piper-store.site"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.avdb/manifest.json"
+  },
+  "version": "1.0.6"
+}

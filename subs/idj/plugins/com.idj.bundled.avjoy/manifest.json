@@ -1,0 +1,45 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "AVJOY：日系 AV（中文字幕）；详情 /video/{数字id}/，播放页内嵌 <source> 的 mp4 直链（随机 vc* CDN 后缀，带 Referer 门禁、约 2 小时到期）。",
+  "entry": "avjoy.js",
+  "id": "com.idj.bundled.avjoy",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "AVJOY",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "avjoy.ws",
+      "*.avjoy.ws"
+    ],
+    "login": false,
+    "media": [
+      "avjoy.ws",
+      "*.vcwinford.cc",
+      "*.vcjuligi.com",
+      "*.vcmathe.com",
+      "*.vcsheaye.cc",
+      "*.vckeepw.top"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.avjoy/manifest.json"
+  },
+  "version": "1.0.2"
+}

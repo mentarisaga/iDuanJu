@@ -1,0 +1,43 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "Whos.tv：日系 AV 影片库；列表 /videos（每页 12 条），分页 /videos/page-{n}?page={n}，搜索 /videos?q=；详情 /videos/{番号}/，播放页 <video-player> 内 <source> 的 v.hersav.me m3u8（无加密、无到期时间戳）。",
+  "entry": "whos.js",
+  "id": "com.idj.bundled.whos",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "Whos.tv",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "whos.tv",
+      "*.whos.tv"
+    ],
+    "login": false,
+    "media": [
+      "v.hersav.me",
+      "*.hersav.me",
+      "whos.tv",
+      "*.whos.tv"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.whos/manifest.json"
+  },
+  "version": "1.0.4"
+}

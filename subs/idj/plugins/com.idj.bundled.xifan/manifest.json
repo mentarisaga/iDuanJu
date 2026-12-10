@@ -1,0 +1,53 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "喜番短剧：快手 tube 接口，精选/新剧/真人/漫剧/完结与 15 个题材、4 个漫剧分类，关键词搜索；详情按 100 集分块取全集，播放走直链 m3u8。",
+  "entry": "xifan.js",
+  "id": "com.idj.bundled.xifan",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "喜番短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "tube.e.kuaishou.com"
+    ],
+    "login": false,
+    "media": [
+      "tube.e.kuaishou.com",
+      "*.kuaishou.com",
+      "*.kwai.com",
+      "*.ksapisrv.com",
+      "*.yximgs.com",
+      "*.kwimgs.com",
+      "*.gifshow.com",
+      "*.originpic.com",
+      "*.rawpic.cn",
+      "*.kwaicdn.com",
+      "*.ks-cdn.com",
+      "*.kspkg.com",
+      "*.kuaishouapp.com",
+      "*.adukwai.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xifan/manifest.json"
+  },
+  "version": "1.0.7"
+}

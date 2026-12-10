@@ -1,0 +1,47 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "爱薇社区（avjb.com）：国产/日本/动漫 AV，KVS 站；播放调详情页 CSRF + /player/spped.php 拿三条签名线路（480p/1080p HLS）；只列免费片（最新走站方免费筛选，分类/搜索过滤门控卡），有免费片的分类在前、没免费片的 9 个分类放最后。",
+  "entry": "avjb.js",
+  "id": "com.idj.bundled.avjb",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "爱薇社区",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "avjb.com",
+      "*.avjb.com",
+      "*.jb-aiwei.cc",
+      "*.imgclh.com",
+      "*.avstatic.com"
+    ],
+    "login": false,
+    "media": [
+      "avjb.com",
+      "*.avjb.com",
+      "*.jb-aiwei.cc",
+      "*.imgclh.com",
+      "*.avstatic.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.avjb/manifest.json"
+  },
+  "version": "1.0.3"
+}

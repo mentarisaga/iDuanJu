@@ -1,0 +1,67 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "18AV（18av.mm-cg.com / 18av.tv）。中文字幕 / 有碼 / 無碼 / 無碼破解 / 素人 / 國產自拍 / H動畫，关键词搜索，播放地址在端内解密后直取 m3u8 多画质（1080P / 720P）。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "18av.js",
+  "id": "com.idj.ext.18av",
+  "language": [
+    "zh",
+    "ja"
+  ],
+  "minAppVersion": "1.5",
+  "name": "18AV",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "18av.mm-cg.com",
+      "*.mm-cg.com",
+      "18av.tv",
+      "*.18av.tv",
+      "eemmhh01.com",
+      "*.eemmhh01.com",
+      "imgstream1.com",
+      "*.imgstream1.com",
+      "streamfastpro.com",
+      "*.streamfastpro.com",
+      "ddaa4.com",
+      "*.ddaa4.com",
+      "mavrtracktor.com",
+      "*.mavrtracktor.com"
+    ],
+    "login": false,
+    "media": [
+      "18av.mm-cg.com",
+      "*.mm-cg.com",
+      "18av.tv",
+      "*.18av.tv",
+      "eemmhh01.com",
+      "*.eemmhh01.com",
+      "imgstream1.com",
+      "*.imgstream1.com",
+      "streamfastpro.com",
+      "*.streamfastpro.com",
+      "ddaa4.com",
+      "*.ddaa4.com",
+      "mavrtracktor.com",
+      "*.mavrtracktor.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.18av/manifest.json"
+  },
+  "version": "1.0.3"
+}

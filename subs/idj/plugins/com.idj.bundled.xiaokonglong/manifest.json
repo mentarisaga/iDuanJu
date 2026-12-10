@@ -1,0 +1,49 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "恐龙短剧：真人短剧 387 部全库，24 个题材频道，封面托管不失效，播放走明文 mp4 直链。简介首行带频道信息。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "xiaokonglong.js",
+  "id": "com.idj.bundled.xiaokonglong",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "恐龙短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "m.svipys.cn",
+      "p3-reading-sign.fqnovelpic.com",
+      "p3-sign.toutiaoimg.com",
+      "v3.toutiaovod.com",
+      "v3-dy-o.zjcdn.com",
+      "svipys-cover.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "m.svipys.cn",
+      "p3-reading-sign.fqnovelpic.com",
+      "p3-sign.toutiaoimg.com",
+      "v3.toutiaovod.com",
+      "v3-dy-o.zjcdn.com",
+      "svipys-cover.web.zaka.live"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xiaokonglong/manifest.json"
+  },
+  "version": "1.0.3"
+}

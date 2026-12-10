@@ -1,0 +1,41 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "金果短剧（play.jinguoduanju.app）。13 个分类（接口现解析，兜底同原 py），短剧全量列表本地分页，详情分集完整，播放走游客设备授权换 Bearer 令牌后取 m3u8 直链。由内置 py 蜘蛛改写。",
+  "entry": "jinguo.js",
+  "id": "com.idj.ext.jinguo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "金果短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "play.jinguoduanju.app",
+      "api-r8x4n6pk.rt3wjw6.com"
+    ],
+    "login": false,
+    "media": [
+      "play.jinguoduanju.app",
+      "api-r8x4n6pk.rt3wjw6.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "shortdrama",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jinguo/manifest.json"
+  },
+  "version": "1.0.0"
+}

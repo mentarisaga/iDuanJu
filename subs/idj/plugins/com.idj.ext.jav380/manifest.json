@@ -1,0 +1,43 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "无码JAV（www.jav380.com）。30 个分类与原 jar 蜘蛛 ZakaJav380Amns 的 CATS 表 1:1 对应（最新/无修正/修正/海外 + 26 个标签），列表/搜索走 WordPress HTML 卡片解析，详情页取 player iframe，play 经播放页 get3G.php 移位解码现取 m3u8/mp4 直链（master 清单在 play 内预解析）。由内置 jar 蜘蛛改写。",
+  "entry": "jav380.js",
+  "id": "com.idj.ext.jav380",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "无码JAV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "jav380.com",
+      "video.520cc.cc",
+      "surecdn.cc"
+    ],
+    "login": false,
+    "media": [
+      "jav380.com",
+      "video.520cc.cc",
+      "surecdn.cc"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jav380/manifest.json"
+  },
+  "version": "1.0.1"
+}

@@ -1,0 +1,46 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "成人视频库，支持分类、搜索与原生 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "entry": "hp-rouvideo.js",
+  "id": "com.iduanju.hp.rouvideo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "肉视频",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "*.rn252.xyz",
+      "*.rou.video",
+      "rn252.xyz",
+      "rou.video",
+      "146-235-213-45.sslip.io"
+    ],
+    "media": [
+      "*.rn252.xyz",
+      "*.rou.video",
+      "rn252.xyz",
+      "rou.video",
+      "146-235-213-45.sslip.io"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.rouvideo/manifest.json"
+  },
+  "version": "1.0.2"
+}

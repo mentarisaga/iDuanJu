@@ -1,0 +1,73 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "快感研究所：中文成人综合站，28 个分类、搜索、AI短剧，点播直接出 HLS 流。简介首行带频道信息。更多片源与插件更新见 TG 频道疾风VPN @jifengvpnchat。",
+  "entry": "kuaigan.js",
+  "id": "com.idj.bundled.kuaigan",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "快感研究所",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "www.kuaigan51.top",
+      "kuaigan51.top",
+      "fqm3u8.cc",
+      "98jpm3u8.vip",
+      "thm3u8.co",
+      "lsbbf12.com",
+      "sryndbsfvd.com",
+      "sghiwygwns.com",
+      "v155p.com",
+      "*.v155p.com",
+      "lajiao2026.com",
+      "*.lajiao2026.com",
+      "sysl2026.com",
+      "*.sysl2026.com",
+      "xbv2608.com",
+      "*.xbv2608.com",
+      "lbsl2026.com",
+      "*.lbsl2026.com"
+    ],
+    "login": false,
+    "media": [
+      "www.kuaigan51.top",
+      "kuaigan51.top",
+      "fqm3u8.cc",
+      "98jpm3u8.vip",
+      "thm3u8.co",
+      "lsbbf12.com",
+      "sryndbsfvd.com",
+      "sghiwygwns.com",
+      "v155p.com",
+      "*.v155p.com",
+      "lajiao2026.com",
+      "*.lajiao2026.com",
+      "sysl2026.com",
+      "*.sysl2026.com",
+      "xbv2608.com",
+      "*.xbv2608.com",
+      "lbsl2026.com",
+      "*.lbsl2026.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.kuaigan/manifest.json"
+  },
+  "version": "1.0.0"
+}

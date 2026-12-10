@@ -1,0 +1,51 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "YY短剧（dymj1.tv）：AI 成人短剧，2634 部；全部/热播榜/推荐榜/潜力榜/5 个专题，详情分集标 VIP，播放直链 HLS；封面走明文镜像。",
+  "entry": "yyduanju.js",
+  "id": "com.idj.bundled.yyduanju",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "YY短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "dymj1.tv",
+      "*.dymj1.tv",
+      "dymj18.tv",
+      "*.dymj18.tv",
+      "d10soes7978umx.cloudfront.net",
+      "*.cloudfront.net",
+      "cdn.g3ejjm8m.com"
+    ],
+    "login": false,
+    "media": [
+      "dymj1.tv",
+      "*.dymj1.tv",
+      "dymj18.tv",
+      "*.dymj18.tv",
+      "d10soes7978umx.cloudfront.net",
+      "*.cloudfront.net",
+      "cdn.g3ejjm8m.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.yyduanju/manifest.json"
+  },
+  "version": "1.0.0"
+}

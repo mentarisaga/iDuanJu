@@ -1,0 +1,35 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "suggestions",
+    "detail",
+    "chapters",
+    "content"
+  ],
+  "description": "xbook小说（xbookcn.net）只读源：长篇目录、短篇 8 分类、双站搜索、详情、目录与正文；长篇按 label 目录分章，短篇一帖一篇",
+  "entry": "xbookcn.js",
+  "id": "com.idj.bundled.xbookcn",
+  "minAppVersion": "1.5",
+  "name": "xbook小说",
+  "permissions": {
+    "http": [
+      "book.xbookcn.net",
+      "blog.xbookcn.net"
+    ],
+    "media": [],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "novel",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xbookcn/manifest.json"
+  },
+  "version": "1.0.0"
+}

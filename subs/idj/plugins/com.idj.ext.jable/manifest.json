@@ -1,0 +1,55 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "Jable 日系全站。最近更新、热门、新片，以及巨乳/熟女/丝袜/Cosplay/校服/女仆/泳装等标签分类；关键词搜索；取流从详情页解析 HLS（AES-128）地址。",
+  "entry": "jable.js",
+  "id": "com.idj.ext.jable",
+  "language": [
+    "zh",
+    "ja",
+    "en"
+  ],
+  "minAppVersion": "1.5",
+  "name": "Jable",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "jable.tv",
+      "www.jable.tv",
+      "assets-cdn.jable.tv",
+      "assets.jable.tv"
+    ],
+    "login": false,
+    "media": [
+      "jable.tv",
+      "*.jable.tv",
+      "mushroomtrack.com",
+      "*.mushroomtrack.com",
+      "*.akamaized.net",
+      "*.cloudfront.net",
+      "*.fastly.net",
+      "*.b-cdn.net",
+      "*.bunnycdn.com",
+      "*.cdn77.org",
+      "*.cloudflarestorage.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jable/manifest.json"
+  },
+  "version": "1.0.7"
+}

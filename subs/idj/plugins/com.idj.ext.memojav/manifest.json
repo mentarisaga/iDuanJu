@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "MemoJav（memojav.org）。与原 py 一致的 8 个分类（New Videos/Best Videos/Actress/Studio/Series/Categories/Label/Director），HTML 解析列表与索引下钻，详情页取演员/片商/导演/年份/标签/剧照，播放走 get_video_info 签名接口现取 m3u8 直链。由内置 py 蜘蛛改写。",
+  "entry": "memojav.js",
+  "id": "com.idj.ext.memojav",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "MemoJav",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "memojav.org",
+      "*.memojav.net"
+    ],
+    "login": false,
+    "media": [
+      "memojav.org",
+      "*.memojav.net",
+      "pics.dmm.co.jp"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.memojav/manifest.json"
+  },
+  "version": "1.0.0"
+}

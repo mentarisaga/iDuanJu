@@ -1,0 +1,44 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "INSAV（insav.tv）。1 个分类「免费放送」与原 py 1:1，接口为 MD5 签名 + AES-256-CBC 加密（与原 py 相同），播放为 /video/getVideoUrl 现取 m3u8 直链。由内置 py 蜘蛛改写。封面走 Cloudflare Worker 解码代理（图床回的是 base64 文本，代理现取现解成真图）。",
+  "entry": "insav.js",
+  "id": "com.idj.ext.insav",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "INSAV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "insav.tv",
+      "yik.yanyunhome.com",
+      "ut.lnh7.com",
+      "broad-mode-6d3d.duoapps.workers.dev"
+    ],
+    "login": false,
+    "media": [
+      "ut.lnh7.com",
+      "yik.yanyunhome.com",
+      "broad-mode-6d3d.duoapps.workers.dev"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.insav/manifest.json"
+  },
+  "version": "1.0.1"
+}

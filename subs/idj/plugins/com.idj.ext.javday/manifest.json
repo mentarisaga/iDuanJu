@@ -1,0 +1,46 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "\n\nJAVDAY（javday.app）：有碼 / 新作上市 / 無修正流出 / 國產AV / AI短劇 / 情色短劇 / 熱門事件，另有最近更新、人氣系列、國產AV廠商三个人气榜；支持关键词（番號、女優、中文）搜索与翻页。\n\n详情页会列出女優、番號、發佈時間和標籤；单片给正片，多集短剧按 Ep1…EpN 全量列出（实测最长 58 集一部不落）。\n\n片源是站点自建的 HLS 直链，裸 m3u8 无加密、不验登录，插件取到地址后先自检清单，活着的才交给播放器；详情页那条带?line= 的会话参数实测过期会 404，插件会自动换成裸地址重试。",
+  "entry": "javday.js",
+  "id": "com.idj.ext.javday",
+  "language": [
+    "zh",
+    "ja"
+  ],
+  "minAppVersion": "1.5",
+  "name": "JAVDAY",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "javday.app",
+      "www.javday.app",
+      "javday.homes",
+      "*.javday.homes"
+    ],
+    "login": false,
+    "media": [
+      "javday.app",
+      "*.javday.app",
+      "javday.homes",
+      "*.javday.homes"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javday/manifest.json"
+  },
+  "version": "1.0.0"
+}

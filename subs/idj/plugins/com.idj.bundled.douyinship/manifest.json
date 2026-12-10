@@ -1,0 +1,46 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "detail",
+    "play"
+  ],
+  "description": "抖阴视频：MacCMS 成人影片库；8 分类 /index.php/vod/type/id/{1-8}.html，每页 24 条，分页 /page/{p}.html；详情 /index.php/vod/detail/id/{n}.html 单集；播放页 player_aaaa JSON 的 kjbwhcnao.com m3u8（无加密、不带 Referer 也 200）。站内搜索坏了（任何词都 500），不提供搜索。",
+  "entry": "douyinship.js",
+  "id": "com.idj.bundled.douyinship",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "抖阴视频",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "douyinship.click",
+      "*.douyinship.click"
+    ],
+    "login": false,
+    "media": [
+      "kjbwhcnao.com",
+      "*.kjbwhcnao.com",
+      "mdutpianzxusifas.com",
+      "*.mdutpianzxusifas.com",
+      "aosikazyy.com",
+      "*.aosikazyy.com",
+      "douyinship.click",
+      "*.douyinship.click"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.douyinship/manifest.json"
+  },
+  "version": "1.0.1"
+}

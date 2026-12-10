@@ -1,0 +1,47 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "6chua：亚洲成人视频站；列表首页 / 与分类 /{slug}/（每页 94 条，站内无分页），搜索 /?search={词}；详情 /?video={token}&cat={分类}/，播放取 <source> 的 master.m3u8（pic.6chua.com 单 720 档，fMP4 分片在 assets.cdn10.com，带 verify= 签名，现取现用，无 Referer 门禁、无加密）。",
+  "entry": "6chua.js",
+  "id": "com.idj.bundled.6chua",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "6chua",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "6chua.com",
+      "www.6chua.com",
+      "pic.6chua.com",
+      "*.6chua.com",
+      "assets.cdn10.com",
+      "*.cdn10.com"
+    ],
+    "login": false,
+    "media": [
+      "pic.6chua.com",
+      "*.6chua.com",
+      "assets.cdn10.com",
+      "*.cdn10.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.6chua/manifest.json"
+  },
+  "version": "1.0.2"
+}

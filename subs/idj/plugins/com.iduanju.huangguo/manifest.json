@@ -1,0 +1,54 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁",
+  "entry": "huangguo.js",
+  "id": "com.iduanju.huangguo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "黄果短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "huangguoai.com",
+      "huangguoai.io",
+      "huangguoai.me",
+      "huangguoai.ai",
+      "*.adihsppe.cc",
+      "*.agdkczeyx.cc",
+      "*.ediayikma.cc",
+      "hgai12.com",
+      "huangguo.video",
+      "*.cloudfront.net",
+      "*.adjykj.com"
+    ],
+    "media": [
+      "*.tjyyjk.cn",
+      "*.qnlycc.cn",
+      "*.drleao.cn",
+      "*.lkkwip.cn",
+      "huangguo.video",
+      "*.cloudfront.net",
+      "*.adjykj.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "shortdrama",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.huangguo/manifest.json"
+  },
+  "version": "1.1.7"
+}

@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "深夜短剧：详情 /detail/{id}/，集数 /play/{id}-1-{集数}/。",
+  "entry": "shenye.js",
+  "id": "com.idj.bundled.shenye",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "深夜短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "licefor.aisydj.cc",
+      "*.aisydj.cc",
+      "media.hgpicimg.cc"
+    ],
+    "login": false,
+    "media": [
+      "media.hgpicimg.cc",
+      "*.aisydj.cc"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.shenye/manifest.json"
+  },
+  "version": "1.0.10"
+}

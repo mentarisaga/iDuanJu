@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "HoHo：免費日本 AV， 無碼 / 有碼 / 中文字幕 / 歐美 4 個分類，關鍵詞搜索與翻頁；詳情頁解析播放器地址（HLS）。",
+  "entry": "hohoj.js",
+  "id": "com.idj.bundled.hohoj",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "HoHo",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "hohoj.tv",
+      "*.ggjav.com"
+    ],
+    "login": false,
+    "media": [
+      "hohoj.tv",
+      "*.ggjav.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hohoj/manifest.json"
+  },
+  "version": "1.0.2"
+}

@@ -1,0 +1,57 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "色花堂：国产自拍、麻豆传媒与黑料吃瓜，每日更新。",
+  "entry": "seht.js",
+  "id": "com.idj.bundled.seht",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "色花堂",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "18sht.com",
+      "*.18sht.com",
+      "yd-cbqv-hls.tjyyjk.cn",
+      "*.tjyyjk.cn",
+      "tp1.adjykj.com",
+      "tp8.adjykj.com",
+      "*.adjykj.com",
+      "pic.adjykj.com",
+      "new2.adjykj.com",
+      "image.adjykj.com"
+    ],
+    "login": false,
+    "media": [
+      "18sht.com",
+      "*.18sht.com",
+      "yd-cbqv-hls.tjyyjk.cn",
+      "*.tjyyjk.cn",
+      "tp1.adjykj.com",
+      "tp8.adjykj.com",
+      "*.adjykj.com",
+      "pic.adjykj.com",
+      "new2.adjykj.com",
+      "image.adjykj.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.seht/manifest.json"
+  },
+  "version": "1.0.4"
+}

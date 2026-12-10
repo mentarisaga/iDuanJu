@@ -1,0 +1,52 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "AI短剧与漫剧，支持分类、排行、搜索和分集播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "entry": "hp-huangdou.js",
+  "id": "com.iduanju.hp.huangdou",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "黄豆短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "*.aihuangdou.com",
+      "aihuangdou.com"
+    ],
+    "media": [
+      "*.aihuangdou.com",
+      "*.doudou520.online",
+      "*.drleao.cn",
+      "*.hhjd.mobi",
+      "*.qnlycc.cn",
+      "*.tjyyjk.cn",
+      "*.zhixunkeji.xyz",
+      "aihuangdou.com",
+      "doudou520.online",
+      "drleao.cn",
+      "hhjd.mobi",
+      "qnlycc.cn",
+      "tjyyjk.cn",
+      "zhixunkeji.xyz"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "shortdrama",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.huangdou/manifest.json"
+  },
+  "version": "1.0.6"
+}

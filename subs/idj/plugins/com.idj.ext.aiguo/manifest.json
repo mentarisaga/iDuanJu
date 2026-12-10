@@ -1,0 +1,52 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play",
+    "accountProfile"
+  ],
+  "description": "爱果短剧(aigo)：最新更新/黄果短剧/爱果原创/魔改短剧 四个分类，关键词搜索与翻页；页面直接解析剧集列表与分集，播放走站点自己的播放会话接口取 HLS 地址。该站除第 1 集外需要登录账号才能播放，第 2 集起需在 App 插件页登录爱果账号后才能播（1.0.4 起 App 插件页有登录入口，登录后 cookie 进插件 jar；未登录时插件会明确提示去登录）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "aiguo.js",
+  "id": "com.idj.ext.aiguo",
+  "language": [
+    "zh"
+  ],
+  "loginUrl": "https://aigo.me/login",
+  "minAppVersion": "1.5",
+  "name": "爱果短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "aigo.me",
+      "www.aigo.me",
+      "worker.aigo.me",
+      "*.aigo.me",
+      "bucket.usemarkt.xyz",
+      "*.usemarkt.xyz"
+    ],
+    "login": true,
+    "media": [
+      "aigo.me",
+      "www.aigo.me",
+      "worker.aigo.me",
+      "*.aigo.me",
+      "bucket.usemarkt.xyz",
+      "*.usemarkt.xyz"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aiguo/manifest.json"
+  },
+  "version": "1.0.9"
+}

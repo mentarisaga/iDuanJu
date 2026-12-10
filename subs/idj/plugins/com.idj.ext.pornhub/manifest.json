@@ -1,0 +1,44 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "Pornhub 官方站点。热榜/评分/评论/最长/本周热门、关键词搜索、HLS+MP4 取流。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "pornhub.js",
+  "id": "com.idj.ext.pornhub",
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.5",
+  "name": "Pornhub",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "www.pornhub.com",
+      "pornhub.com"
+    ],
+    "login": false,
+    "media": [
+      "pornhub.com",
+      "*.pornhub.com",
+      "*.phncdn.com",
+      "*.phprcdn.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.pornhub/manifest.json"
+  },
+  "version": "1.0.2"
+}

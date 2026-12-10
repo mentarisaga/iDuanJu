@@ -1,0 +1,50 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "禁果短剧（jinguoduanju.app）：推荐 / 热度 / 原创分类 / 标签筛选，关键词搜索。片源地址由服务端预先整理，播放不需要设备发送登录凭证，换网络也能播。简介首行带频道信息。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "jinguoduanju.js",
+  "id": "com.idj.ext.jinguoduanju",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "禁果短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "jinguoduanju.app",
+      "www.jinguoduanju.app",
+      "play.jinguoduanju.app",
+      "jgdj.app",
+      "www.jgdj.app",
+      "*.jinguoduanju.app",
+      "postman-echo.com",
+      "jgplay-k7m3.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "*.jinguoduanju.app",
+      "*.jgdj.app",
+      "*.rt3wjw6.com",
+      "*.ygrwdsgt.cc"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jinguoduanju/manifest.json"
+  },
+  "version": "1.3.4"
+}

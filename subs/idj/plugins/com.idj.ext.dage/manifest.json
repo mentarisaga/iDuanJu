@@ -1,0 +1,41 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "大哥视频（dage.one，Vue 单页 + /api 接口，信封反转+base64 解码）。32 个视频分类，播放走接口 play 字段的真 m3u8。",
+  "entry": "dage.js",
+  "id": "com.idj.ext.dage",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "大哥视频",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "dage.one",
+      "dage01.net"
+    ],
+    "login": false,
+    "media": [
+      "*.dycp444.com",
+      "*.sgvafw.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.dage/manifest.json"
+  },
+  "version": "1.0.0"
+}

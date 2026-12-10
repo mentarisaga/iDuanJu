@@ -1,0 +1,52 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "火龙漫剧（com.tencent.kairos）：短剧频道瀑布流、多关键词聚合剧库、题材分类、全站搜索、整剧分集、腾讯视频 HLS 直出播放",
+  "entry": "qqmanju.js",
+  "id": "com.zaka.qqmanju",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.0.0",
+  "name": "火龙漫剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "pbaccess.video.qq.com",
+      "node.video.qq.com",
+      "vd6.l.qq.com",
+      "vd.l.qq.com",
+      "vi.l.qq.com",
+      "v.qq.com",
+      "m.manju.v.qq.com",
+      "h5vv.video.qq.com",
+      "dm.video.qq.com"
+    ],
+    "login": false,
+    "media": [
+      "*.qpic.cn",
+      "*.gtimg.cn",
+      "*.smtcdns.com",
+      "*.tc.qq.com",
+      "*.video.qq.com",
+      "*.qq.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "shortdrama",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.zaka.qqmanju/manifest.json"
+  },
+  "version": "1.0.4"
+}

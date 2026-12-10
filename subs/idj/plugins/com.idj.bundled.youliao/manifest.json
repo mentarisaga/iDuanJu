@@ -1,0 +1,51 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "detail",
+    "play"
+  ],
+  "description": "有料视频：13 个分类 + 最新更新；详情播完整全片（试看地址同目录换 index.m3u8）。本版封面改为本站托管的公开图（原站图片是加密数据，播放器直接加载会空白），全站 2.9 万部封面已镜像。简介首行带频道信息。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "youliao.js",
+  "id": "com.idj.bundled.youliao",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "有料视频",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "wyinit.al.ndsgnw.com",
+      "init.ylapi2028.com",
+      "wyinit.al.akqgmf.com",
+      "wyinit.ylapi9527.com",
+      "wyapi.al.ndsgnw.com",
+      "api.ylapi2028.com",
+      "api.al.ndsgnw.com",
+      "qgsp.m.cptvjs.cn",
+      "qgtp.m.cptvjs.cn",
+      "*.cptvjs.cn",
+      "ylcover-k7m3.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "qgsp.m.cptvjs.cn",
+      "qgtp.m.cptvjs.cn",
+      "*.cptvjs.cn",
+      "ylcover-k7m3.web.zaka.live"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.youliao/manifest.json"
+  },
+  "version": "1.1.0"
+}

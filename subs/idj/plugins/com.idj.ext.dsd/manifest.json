@@ -1,0 +1,48 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "帝果（dsd.com.se）：独家精选 / 中文字幕 / 最新无码 / 无码破解 / 最新中文 / 最新免费，关键词搜索。VIP 专享片自动解析真实片源（已实测 20/20 可播）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "dsd.js",
+  "id": "com.idj.ext.dsd",
+  "language": [
+    "zh",
+    "ja"
+  ],
+  "minAppVersion": "1.5",
+  "name": "帝果",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "dsd.com.se",
+      "www.dsd.com.se",
+      "*.dsd.com.se",
+      "dsd901.lol",
+      "www.dsd901.lol"
+    ],
+    "login": false,
+    "media": [
+      "dsd.com.se",
+      "*.dsd.com.se",
+      "dsd901.lol",
+      "www.dsd901.lol"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.dsd/manifest.json"
+  },
+  "version": "1.1.4"
+}

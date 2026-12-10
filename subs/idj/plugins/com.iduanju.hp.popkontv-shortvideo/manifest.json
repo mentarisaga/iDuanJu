@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "韩国主播短视频，支持推荐、分页与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+  "entry": "hp-popkontv-shortvideo.js",
+  "id": "com.iduanju.hp.popkontv-shortvideo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "韩国Pop",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "*.popkontv.com",
+      "popkontv.com"
+    ],
+    "media": [
+      "*.hscdn.com",
+      "*.popkontv.com",
+      "hscdn.com",
+      "popkontv.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "shortdrama",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.popkontv-shortvideo/manifest.json"
+  },
+  "version": "1.0.1"
+}

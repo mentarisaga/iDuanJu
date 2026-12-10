@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "4K短剧（wyswspqjtr.click）。22 个分类，HTML 解析卡片与详情，播放页现取 playUrl 的 m3u8 直链播放。由内置 py 蜘蛛改写。",
+  "entry": "ai4k.js",
+  "id": "com.idj.ext.ai4k",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "4K短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "wyswspqjtr.click"
+    ],
+    "login": false,
+    "media": [
+      "sghiwygwns.com",
+      "img.uyjthen.com",
+      "pp2.xbp261111.top",
+      "155p261111.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.ai4k/manifest.json"
+  },
+  "version": "1.0.1"
+}

@@ -1,0 +1,46 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "JAV777（www.jav777.xyz，WordPress HTML 站，Cloudflare 仅 CDN 缓存、无挑战盾）。分类与内置 jar 蜘蛛 ZakaJav777Amns 1:1 共 16 个：最新上架+中文字幕分类+14 个厂商 tag（STARS/MIAA/MIDV/NACR/PRED/FSDSS/ADN/CAWD/IPZZ/ALDN/DASD/MIDE/ABP/JUFE）；列表/搜索/详情走站页 HTML 解析，详情取 player iframe 嵌入页，play 按原蜘蛛 get3G.php 移位+百分号解码取 surecdn.cc 的 m3u8（解码前先还原 JS 字符串 \\' 转义，与站方 myencryptHTML 口径一致）。由内置 jar 蜘蛛 ZakaJav777Amns 改写。",
+  "entry": "jav777.js",
+  "id": "com.idj.ext.jav777",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "JAV777",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "www.jav777.xyz",
+      "jav777.xyz",
+      "*.520cc.cc",
+      "video.520call.me",
+      "surecdn.cc"
+    ],
+    "login": false,
+    "media": [
+      "www.jav777.xyz",
+      "*.520cc.cc",
+      "video.520call.me",
+      "surecdn.cc"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jav777/manifest.json"
+  },
+  "version": "1.0.1"
+}

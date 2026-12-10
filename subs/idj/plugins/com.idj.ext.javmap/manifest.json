@@ -1,0 +1,51 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "日本AV大全（javmap.com，帝国CMS 站）。19 个分类与内置蜘蛛硬编码导航表 1:1（最新/热门/有码/无码/素人/欧美/中文字幕 + 12 个标签类），列表卡片、搜索（帝国CMS 搜索 POST 跳转）、详情（vid/cid、线路 data-pathid、标签）与播放全链照蜘蛛复刻：播放经 /e/DownSys/Player/ 取 iframe 播放页、解 Dean-Edwards 混淆包取 links 的 hls3/hls4/hls2/hls1 线路、候选清单逐个验 #EXTM3U、主清单在 play 内预解析到子清单后直递播放器（带 iframe 源站 Referer）。由内置 jar 蜘蛛 ZakaJavmapAmns 改写。",
+  "entry": "javmap.js",
+  "id": "com.idj.ext.javmap",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "日本AV大全",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "javmap.com",
+      "7mmtv.sx",
+      "streamsuperpro.com",
+      "*.streamsuperpro.com",
+      "images.x6av.com",
+      "*.cdn.sx",
+      "x6av.com"
+    ],
+    "login": false,
+    "media": [
+      "javmap.com",
+      "7mmtv.sx",
+      "streamsuperpro.com",
+      "*.streamsuperpro.com",
+      "images.x6av.com",
+      "*.cdn.sx",
+      "x6av.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javmap/manifest.json"
+  },
+  "version": "1.0.1"
+}

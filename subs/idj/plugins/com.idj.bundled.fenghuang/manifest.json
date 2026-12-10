@@ -1,0 +1,56 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\n凤凰免费AI（fenghuangdjpop.buzz）：AI成人短剧、AI剧集、AI成人漫剧，另有麻豆与番号内容，MacCMS 站，全站免费，无登录。\n\n播放：详情页按集列出，点哪集播哪集；播放页 player_aaaa 明文 m3u8，原画 HLS。流 host 按片轮换（aim3u8.vip、98jpm3u8.vip 已实测出真流）。封面 98jpg1.vip 真 JPEG。\n\nv1.0.0：首版。首页 /lucky7/、分类 AI成人短剧 / AI成人漫剧 / AI剧集（可翻页）、中文搜索（可翻页）。",
+  "entry": "fenghuang.js",
+  "id": "com.idj.bundled.fenghuang",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "凤凰短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "s2etf0.fenghuangdjpop.buzz",
+      "*.fenghuangdjpop.buzz",
+      "fenghuangdjpop.buzz",
+      "98jpg1.vip",
+      "*.98jpg1.vip",
+      "aim3u8.vip",
+      "*.aim3u8.vip",
+      "98jpm3u8.vip",
+      "*.98jpm3u8.vip"
+    ],
+    "login": false,
+    "media": [
+      "s2etf0.fenghuangdjpop.buzz",
+      "*.fenghuangdjpop.buzz",
+      "fenghuangdjpop.buzz",
+      "98jpg1.vip",
+      "*.98jpg1.vip",
+      "aim3u8.vip",
+      "*.aim3u8.vip",
+      "98jpm3u8.vip",
+      "*.98jpm3u8.vip"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.fenghuang/manifest.json"
+  },
+  "version": "1.0.1"
+}

@@ -1,0 +1,50 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\nWOWXXX（wowxxx.to）：英文欧美站，KVS 系统。最新视频 / 热门影片 / 最佳视频三个榜单，30 多个中文题材分类，中英文关键词搜索，全部支持翻页。\n\n画质：详情页把 2160P / 720P / 480P 各列一条，点哪档就播哪档；播放页「画质」里还能直接切。不会再出现「点了 2160P 结果播 720P」。片源是站点直给的 mp4（支持分段，边下边播）。\n\nv1.2.0：每档分辨率独立可选；播放时把全部档位交给播放器，选中的排第一；去掉会自动降级到 720 的源头探测。",
+  "entry": "wowxxx.js",
+  "id": "com.idj.bundled.wowxxx",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "WOWXXX",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "wowxxx.to",
+      "*.wowxxx.to",
+      "fpvcdn.com",
+      "*.fpvcdn.com",
+      "*.fpv-cdn.com",
+      "fpv-cdn.com"
+    ],
+    "login": false,
+    "media": [
+      "wowxxx.to",
+      "*.wowxxx.to",
+      "fpvcdn.com",
+      "*.fpvcdn.com",
+      "*.fpv-cdn.com",
+      "fpv-cdn.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.wowxxx/manifest.json"
+  },
+  "version": "1.2.0"
+}

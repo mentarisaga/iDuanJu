@@ -1,0 +1,47 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "AV大平台（porndav.com，蜘蛛 Zaka9SexAmns 1:1 改写）。分类照蜘蛛：首页 /video/type/ 动态抽取（现行 5 类：中文/無碼/歐美/國產/AI短劇），不足 3 个回退蜘蛛硬编码 15 类，末尾附下载日榜。列表/详情/搜索 HTML 直解，封面 image.porndav.com。正片需站方登入購買（購買單隻付费墙，不绕），插件只给站方对匿名访客免费下发的約 90 秒預告 HLS（porndav.com/trailer/<id>，AES-128、密钥公开，分片 *.sh06.co），详情与线路名均如实标注預告。搜索已按站方真实表单字段修复（type=films&query=，蜘蛛原 q= 参数站方已不认）。free/短影片/每日上新三类为站方客户端加载页、无服务端卡片，蜘蛛与插件同样取空。由内置 jar 蜘蛛 Zaka9SexAmns 改写。",
+  "entry": "avbigplat.js",
+  "id": "com.idj.ext.avbigplat",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "AV大平台",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "porndav.com",
+      "image.porndav.com",
+      "9sex.tv",
+      "www.9sex.tv",
+      "*.sh06.co"
+    ],
+    "login": false,
+    "media": [
+      "porndav.com",
+      "image.porndav.com",
+      "9sex.tv",
+      "www.9sex.tv",
+      "*.sh06.co"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.avbigplat/manifest.json"
+  },
+  "version": "1.0.1"
+}

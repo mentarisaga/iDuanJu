@@ -1,0 +1,41 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "AV Today（avtoday.io）。16 个分类与原 py 1:1 对应，播放页现取 mp4 直链播放。由内置 py 蜘蛛改写。",
+  "entry": "avtoday.js",
+  "id": "com.idj.ext.avtoday",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "AV Today",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "avtoday.io"
+    ],
+    "login": false,
+    "media": [
+      "video.xdmm.workers.dev",
+      "preview.xdmm.workers.dev",
+      "avtoday.io"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.avtoday/manifest.json"
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,46 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "含羞草：国产/主播/日韩/欧美/动漫/AI短剧等分类，关键词搜索，合集选集；播放走试看地址改写全片。简介首行带频道信息。更多片源与插件更新见 TG 频道疾风VPN @jifengvpnchat（封面已托管，列表不再空白）。",
+  "entry": "hanxiucao.js",
+  "id": "com.idj.bundled.hanxiucao",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "含羞草",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "a82o.j3mqn.com",
+      "a64x.gbr2q.com",
+      "www.ju1m1.com",
+      "*.nasuiyile.com",
+      "*.beikept.com",
+      "hancover.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "*.nasuiyile.com",
+      "*.beikept.com",
+      "hancover.web.zaka.live"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hanxiucao/manifest.json"
+  },
+  "version": "1.1.0"
+}

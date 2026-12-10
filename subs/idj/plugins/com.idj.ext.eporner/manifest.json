@@ -1,0 +1,43 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "Eporner 官方 API。最新、本周/本月热门、评分最高、最多观看、搜索；列表与详情完整（取流受站点会话校验限制）。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "eporner.js",
+  "id": "com.idj.ext.eporner",
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.5",
+  "name": "Eporner",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "www.eporner.com",
+      "eporner.com",
+      "static-sg-cdn.eporner.com"
+    ],
+    "login": false,
+    "media": [
+      "eporner.com",
+      "*.eporner.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.eporner/manifest.json"
+  },
+  "version": "1.0.2"
+}

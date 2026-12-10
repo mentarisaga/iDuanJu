@@ -1,0 +1,48 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\n妻友社（视频站）：最新/推荐/国产/换妻原创/乱伦/AV/AI漫剧/传媒/网黄/动漫/欧美/重口/禁片 13 个分类，关键词搜索；片源走服务端预扫索引（普通 GET，不碰请求头），播放地址插件内用游客令牌本地签名；游客 token 插件自己登录刷新，不依赖索引服务器上的配置。\n\n注意：索引是提前抓的，站点刚上架的新片可能还没同步，点开会提示；封面为解密后重托管的缩略图。",
+  "entry": "qiyoushe.js",
+  "id": "com.idj.bundled.qiyoushe",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "妻友社",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "qiyou-idx-z4k8.web.zaka.live",
+      "d1kmvkv4iwtiup.cloudfront.net",
+      "*.cloudfront.net"
+    ],
+    "login": false,
+    "media": [
+      "*.cloudfront.net",
+      "d1kmvkv4iwtiup.cloudfront.net",
+      "*.arpuum.cn",
+      "qiyouts.arpuum.cn",
+      "qiyouimage.arpuum.cn",
+      "qiyou-idx-z4k8.web.zaka.live",
+      "*.qy2api.xyz",
+      "*.bedfpk.cn"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.qiyoushe/manifest.json"
+  },
+  "version": "1.0.1"
+}

@@ -1,0 +1,34 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "suggestions",
+    "detail",
+    "chapters",
+    "content"
+  ],
+  "description": "99小说（99xs.sbs）只读源：最新更新、9 个分类、搜索、详情、目录与正文；一篇文章按页拆成多章",
+  "entry": "xs99.js",
+  "id": "com.idj.bundled.xs99",
+  "minAppVersion": "1.5",
+  "name": "99小说",
+  "permissions": {
+    "http": [
+      "99xs.sbs"
+    ],
+    "media": [],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "novel",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xs99/manifest.json"
+  },
+  "version": "1.0.1"
+}

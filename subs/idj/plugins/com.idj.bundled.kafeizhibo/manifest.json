@@ -1,0 +1,47 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "体育赛事直播+录像回放（足球/篮球/NBA），直播与录像都是一条信号一条线路（原声在前），录像含 NBA 分类；修复录像线路取流 403（分片地址不带 Referer）",
+  "entry": "kafeizhibo.js",
+  "id": "com.idj.bundled.kafeizhibo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "咖啡体育",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "kafeizhibo.cc",
+      "cdn.sportnanoapi.com",
+      "hello.ooo0ooo.top",
+      "pul-tenm.gkykp.com",
+      "*.123kq.live"
+    ],
+    "login": false,
+    "media": [
+      "kafeizhibo.cc",
+      "cdn.sportnanoapi.com",
+      "*.ooo0ooo.top",
+      "pul-tenm.gkykp.com",
+      "*.123kq.live"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.kafeizhibo/manifest.json"
+  },
+  "version": "1.0.7"
+}

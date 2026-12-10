@@ -1,0 +1,44 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "XNXX 官方站点。月度榜、标签分类、关键词搜索、HLS+MP4 取流。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "xnxx.js",
+  "id": "com.idj.ext.xnxx",
+  "language": [
+    "en"
+  ],
+  "minAppVersion": "1.5",
+  "name": "XNXX",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "www.xnxx.com",
+      "xnxx.com"
+    ],
+    "login": false,
+    "media": [
+      "xnxx.com",
+      "*.xnxx.com",
+      "*.xnxx-cdn.com",
+      "*.xhcdn.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.xnxx/manifest.json"
+  },
+  "version": "1.0.2"
+}

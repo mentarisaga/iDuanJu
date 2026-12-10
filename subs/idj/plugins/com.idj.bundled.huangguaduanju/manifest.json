@@ -1,0 +1,47 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "黄瓜短剧：只走官方主站 hgdju.com 现行 JSON API（/api/home、/api/videos、/api/videos/{id}、/api/search、/api/videos/{id}/play?ep={n}），不再走加密 API，不再用 zaka 重托管；封面走站内 share/cover 明文图；播放取 hls.ohjzmm.cn 的 m3u8（分片/key 在 tx.doudou520.online、ts.zhixunkeji.xyz、mts.hhjd.mobi 轮换，带 auth_key 时间戳；streams 带播放页 Referer）。\n\nv1.0.7：按 Eric 思路重写——官方主站直连，删加密 API 与 zaka 封面托管；分类改为本站现行三条线（黄瓜原创/短剧/漫剧）+推荐/最新；旧 slug id 不再可用，新 id 全是数字。",
+  "entry": "huangguaduanju.js",
+  "id": "com.idj.bundled.huangguaduanju",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "黄瓜短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "hgdju.com"
+    ],
+    "login": false,
+    "media": [
+      "hgdju.com",
+      "hls.ohjzmm.cn",
+      "*.ohjzmm.cn",
+      "ts.zhixunkeji.xyz",
+      "*.zhixunkeji.xyz",
+      "tx.doudou520.online",
+      "*.doudou520.online",
+      "mts.hhjd.mobi",
+      "*.hhjd.mobi"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.huangguaduanju/manifest.json"
+  },
+  "version": "1.0.7"
+}

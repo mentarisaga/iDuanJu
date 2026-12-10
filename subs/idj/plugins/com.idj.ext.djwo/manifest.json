@@ -1,0 +1,49 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "短剧窝（langwonqyl.forum）。分类由首页动态解析（约 67 个，旗标过滤后），播放页 var playUrl 直取 m3u8。由内置 py 蜘蛛改写。1.0.2：首页一次请求同时拿分类和卡片，不再另取第一分类（修手机上首页板超时变空）。1.0.3：请求失败重试前等一等（修站方限流 429 导致分类空）。1.0.4：限流重试加到 5 次、间隔拉开（修共享 IP 上持续 429）。1.0.5：分类取数失败时回退到 1 小时内的缓存（修限流时板子闪现后变空）。1.0.6：分类加 group 字段，修标签与下一个分类错位（国产视频板显示的是精品推荐的内容）。",
+  "entry": "djwo.js",
+  "id": "com.idj.ext.djwo",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "短剧窝",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "langwonqyl.forum",
+      "qfwyshwxsw.com",
+      "*.qfwyshwxsw.com",
+      "fa.sl260204.top",
+      "*.sl260204.top"
+    ],
+    "login": false,
+    "media": [
+      "v.heicdn.com",
+      "iuewgnbvk.com",
+      "pic.heiimg.com",
+      "qfwyshwxsw.com",
+      "*.qfwyshwxsw.com",
+      "fa.sl260204.top",
+      "*.sl260204.top"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.djwo/manifest.json"
+  },
+  "version": "1.0.6"
+}

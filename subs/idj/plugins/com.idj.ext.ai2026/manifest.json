@@ -1,0 +1,42 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "2026短剧（2026aidj789.lol，经跳转页解析现行域名）。5 个分类与站点导航 1:1，播放为详情页现取 m3u8 直链。由内置 py 蜘蛛改写。",
+  "entry": "ai2026.js",
+  "id": "com.idj.ext.ai2026",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "2026短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "11171224.2026aidj789.lol",
+      "2026.2026aidjtz.top"
+    ],
+    "login": false,
+    "media": [
+      "qmjpg13.xyz",
+      "qmm3u8.vip",
+      "11171224.2026aidj789.lol"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.ai2026/manifest.json"
+  },
+  "version": "1.0.1"
+}

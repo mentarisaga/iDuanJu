@@ -1,0 +1,40 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "detail",
+    "play"
+  ],
+  "description": "多读短剧（duodutek 接口）：甜宠/逆袭/热血/现代/古代五个分类，列表与分集走接口，播放取直链 m3u8；站内没有搜索。简介首行带频道信息。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "duodu.js",
+  "id": "com.idj.bundled.duodu",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "多读短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "read.api.duodutek.com",
+      "img.novel.wsljf.xyz"
+    ],
+    "login": false,
+    "media": [
+      "read.api.duodutek.com",
+      "img.novel.wsljf.xyz"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.duodu/manifest.json"
+  },
+  "version": "1.0.0"
+}

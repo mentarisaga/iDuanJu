@@ -1,0 +1,39 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "suggestions",
+    "detail",
+    "chapters",
+    "content"
+  ],
+  "description": "番茄小说官网（fanqienovel.com）只读源：书城推荐、排行榜、详情、目录与正文；正文的字体混淆在插件内解码",
+  "entry": "fanqie.js",
+  "id": "com.iduanju.novel.fanqie",
+  "minAppVersion": "1.5",
+  "name": "番茄小说",
+  "permissions": {
+    "http": [
+      "fanqienovel.com",
+      "api5-normal-sinfonlinea.fqnovel.com",
+      "log5-applog-lq.fqnovel.com"
+    ],
+    "media": [
+      "*.byteimg.com",
+      "*.fqnovelpic.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "novel",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.novel.fanqie/manifest.json"
+  },
+  "version": "1.0.1"
+}

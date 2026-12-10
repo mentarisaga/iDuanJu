@@ -1,0 +1,52 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "51短剧：入口 51dj20.com 跳转线路 aa/ab/ac.dtfjefgfr.cc；详情 /video/{id}/，第2集起 /video/{id}/ep-{n}/。",
+  "entry": "51duanju.js",
+  "id": "com.idj.bundled.51duanju",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "51短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "51dj20.com",
+      "gtahrkfq.cc",
+      "aa.dtfjefgfr.cc",
+      "ab.dtfjefgfr.cc",
+      "ac.dtfjefgfr.cc",
+      "*.dtfjefgfr.cc",
+      "51djweb.com",
+      "0b781.dtfjefgfr.cc",
+      "51hub.com",
+      "*.51hub.com"
+    ],
+    "login": false,
+    "media": [
+      "*.dtfjefgfr.cc",
+      "pic.mmgbaa.cn",
+      "*.ohjzmm.cn",
+      "51hub.com",
+      "*.51hub.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.51duanju/manifest.json"
+  },
+  "version": "1.0.13"
+}

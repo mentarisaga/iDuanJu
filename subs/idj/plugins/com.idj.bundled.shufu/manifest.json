@@ -1,0 +1,65 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "熟妇天堂视频（苹果 CMS，28 个分类，列表/详情/搜索/播放；HLS AES-128 加密流由播放器原生解密）",
+  "entry": "shufu.js",
+  "id": "com.idj.bundled.shufu",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "name": "熟妇天堂",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "sfttmodfavor.buzz",
+      "*.sfttmodfavor.buzz",
+      "thjpg16.vip",
+      "*.thjpg16.vip",
+      "thzy1.me",
+      "*.thzy1.me",
+      "img.omutf.com",
+      "*.img.omutf.com",
+      "img.uyjthen.com",
+      "*.img.uyjthen.com",
+      "img.tphsck.com",
+      "*.img.tphsck.com"
+    ],
+    "login": false,
+    "media": [
+      "sfttmodfavor.buzz",
+      "*.sfttmodfavor.buzz",
+      "thjpg16.vip",
+      "*.thjpg16.vip",
+      "thzy1.me",
+      "*.thzy1.me",
+      "img.omutf.com",
+      "*.img.omutf.com",
+      "img.uyjthen.com",
+      "*.img.uyjthen.com",
+      "img.tphsck.com",
+      "*.img.tphsck.com",
+      "thm3u8.co",
+      "*.thm3u8.co",
+      "thts4.top",
+      "*.thts4.top"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.shufu/manifest.json"
+  },
+  "version": "1.0.1"
+}

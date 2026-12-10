@@ -1,0 +1,40 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "短剧AV（aisee10w29.buzz）。2 个分类，播放页取数后经黄果接口换 m3u8 代理地址直播。由内置 py 蜘蛛改写。",
+  "entry": "aidj.js",
+  "id": "com.idj.ext.aidj",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "短剧AV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "aisee10w29.buzz"
+    ],
+    "login": false,
+    "media": [
+      "aisee10w29.buzz",
+      "media.hgpicimg.cc"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aidj/manifest.json"
+  },
+  "version": "1.0.1"
+}

@@ -1,0 +1,45 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "西瓜短剧：短剧/电影/电视剧/AI短剧四个分类，列表与搜索走公开接口，详情与播放走游客登录换直链；主站不通自动切 www 备份域。简介首行带频道信息。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "xigua.js",
+  "id": "com.idj.bundled.xigua",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "西瓜短剧",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "m.xgshort.com",
+      "www.xgshort.com",
+      "static.656932.com",
+      "s3.656932.com"
+    ],
+    "login": false,
+    "media": [
+      "m.xgshort.com",
+      "www.xgshort.com",
+      "static.656932.com",
+      "s3.656932.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xigua/manifest.json"
+  },
+  "version": "1.0.0"
+}

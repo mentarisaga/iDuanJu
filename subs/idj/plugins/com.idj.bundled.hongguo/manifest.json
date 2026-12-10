@@ -1,0 +1,95 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play",
+    "danmaku",
+    "filterPanel",
+    "peopleRank",
+    "person",
+    "authQrStart",
+    "authQrPoll",
+    "accountProfile",
+    "accountLogout",
+    "accountHistory",
+    "accountReportProgress",
+    "accountFavorites",
+    "accountSetFavorite"
+  ],
+  "description": "疾风红果 · 榜单 / 真人剧 / 漫剧 / AI剧 / 搜索 / 多画质播放（含 CENC 解密密钥解析）",
+  "entry": "hongguo.js",
+  "id": "com.idj.bundled.hongguo",
+  "language": [
+    "zh"
+  ],
+  "loginUrl": "https://hongguoduanju.com/",
+  "minAppVersion": "1.5",
+  "name": "疾风红果",
+  "permissions": {
+    "cloudflare": false,
+    "cookieShare": [
+      {
+        "from": "hongguoduanju.com",
+        "names": [
+          "sessionid",
+          "sessionid_ss",
+          "sid_tt",
+          "sid_guard",
+          "uid_tt",
+          "uid_tt_ss",
+          "sid_ucp_v1",
+          "ssid_ucp_v1",
+          "passport_auth_status",
+          "passport_auth_status_ss"
+        ],
+        "to": [
+          "api5-normal-sinfonlinea.fqnovel.com",
+          "api5-normal-sinfonlineb.fqnovel.com",
+          "api5-normal-sinfonlinec.fqnovel.com",
+          "reading.snssdk.com"
+        ]
+      }
+    ],
+    "http": [
+      "*.fqnovel.com",
+      "*.snssdk.com",
+      "hongguoduanju.com",
+      "*.hongguoduanju.com"
+    ],
+    "login": true,
+    "media": [
+      "*.byteimg.com",
+      "*.ibytedtos.com",
+      "*.pstatp.com",
+      "*.bytecdn.cn",
+      "*.douyinvod.com",
+      "*.zjcdn.com",
+      "*.toutiaovod.com",
+      "*.volccdn.com",
+      "*.ixigua.com",
+      "*.fqnovelpic.com",
+      "*.novelpic.com",
+      "*.bytegoofy.com",
+      "*.snssdk.com",
+      "*.fqnovel.com",
+      "*.vlabvod.com",
+      "*.huoshanvod.com",
+      "*.qznovelvod.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "shortdrama",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hongguo/manifest.json"
+  },
+  "version": "1.1.17"
+}

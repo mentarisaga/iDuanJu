@@ -1,0 +1,50 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\n荔枝短剧（liz01.com）：全站 858 部 AI短剧，都市 / 现言 / 古装 / 玄幻 / 商战 / 古言 / 仙侠 / 战神 / 甜宠 / 奇幻 / 逆袭 / 青春 / 权谋 / 科幻 / 动作 / 家庭 / 穿越 / 男同 共 18 个分类，外加全部短剧、热门、热播周榜三个聚合入口和热门标签入口；全部支持翻页、关键词搜索。\n\n封面：站点封面是 AES-256 加密的图，App 直接拿是乱码，本插件全部预先解密、缩图后托管，列表和详情都能正常出图。\n\n取流：走站点带签名的 HLS 清单（AES-128），key 和分片都是绝对地址，播放器直连，不中转。",
+  "entry": "lizhi.js",
+  "id": "com.idj.bundled.lizhi",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "荔枝短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "liz01.com",
+      "www.liz01.com",
+      "qiyou-idx-z4k8.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "liz01.com",
+      "*.liz01.com",
+      "qiyou-idx-z4k8.web.zaka.live",
+      "media.locals3canplaycdn.com",
+      "*.locals3canplaycdn.com",
+      "*.hcubam.com",
+      "*.iwanna.tv",
+      "videos.xncfcdnserver.com",
+      "*.xncfcdnserver.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.lizhi/manifest.json"
+  },
+  "version": "1.0.1"
+}

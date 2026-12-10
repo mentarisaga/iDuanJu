@@ -1,0 +1,43 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "321AV：日本 AV 在线看；详情/播放 /vodplay/{数字id}-1-1.html，播放入口 /private-getvideo/{番号} 返回 playlist，取其中 v.hersav.me 的 m3u8（无 Referer 门禁、无加密）。",
+  "entry": "321av.js",
+  "id": "com.idj.bundled.321av",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "321AV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "321av.art",
+      "*.321av.art"
+    ],
+    "login": false,
+    "media": [
+      "321av.art",
+      "*.vcwinford.cc",
+      "v.hersav.me",
+      "*.hersav.me"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.321av/manifest.json"
+  },
+  "version": "1.0.3"
+}

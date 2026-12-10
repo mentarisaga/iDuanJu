@@ -1,0 +1,114 @@
+{
+  "adult": false,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "play",
+    "search",
+    "charts",
+    "playlists",
+    "playlistDetail",
+    "lyrics",
+    "authQrStart",
+    "authQrPoll",
+    "accountProfile",
+    "accountPlaylists",
+    "accountLogout"
+  ],
+  "description": "汽水音乐外部插件：官方热榜与歌单、原生扫码/网页登录、云歌单同步、歌词与高清音频直连解析",
+  "entry": "music-qishui.js",
+  "id": "com.iduanju.music.qishui",
+  "language": [
+    "zh"
+  ],
+  "loginUrl": "https://music.douyin.com/",
+  "minAppVersion": "1.6",
+  "name": "汽水音乐",
+  "permissions": {
+    "cookieShare": [
+      {
+        "from": "api.qishui.com",
+        "names": [
+          "sessionid",
+          "sessionid_ss",
+          "sid_tt",
+          "uid_tt",
+          "sid_guard",
+          "passport_csrf_token",
+          "ttwid"
+        ],
+        "to": [
+          "music.douyin.com",
+          "beta-luna.douyin.com",
+          "*.qishui.com",
+          "*.douyin.com"
+        ]
+      },
+      {
+        "from": "music.douyin.com",
+        "names": [
+          "sessionid",
+          "sessionid_ss",
+          "sid_tt",
+          "uid_tt",
+          "sid_guard",
+          "passport_csrf_token",
+          "ttwid"
+        ],
+        "to": [
+          "api.qishui.com",
+          "beta-luna.douyin.com",
+          "*.qishui.com",
+          "*.douyin.com"
+        ]
+      },
+      {
+        "from": "beta-luna.douyin.com",
+        "names": [
+          "sessionid",
+          "sessionid_ss",
+          "sid_tt",
+          "uid_tt",
+          "sid_guard",
+          "passport_csrf_token",
+          "ttwid"
+        ],
+        "to": [
+          "api.qishui.com",
+          "music.douyin.com",
+          "*.qishui.com"
+        ]
+      }
+    ],
+    "http": [
+      "music.douyin.com",
+      "beta-luna.douyin.com",
+      "api.qishui.com",
+      "*.qishui.com",
+      "*.douyin.com"
+    ],
+    "login": true,
+    "media": [
+      "*.douyinvod.com",
+      "*.douyinpic.com",
+      "*.byteimg.com",
+      "*.ibyteimg.com",
+      "*.toutiaoimg.com",
+      "*.bytecdn.cn",
+      "*.snssdk.com",
+      "*.pstatp.com",
+      "*.qishui.com",
+      "*.tiktokcdn.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "music",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.qishui/manifest.json"
+  },
+  "version": "1.0.2"
+}

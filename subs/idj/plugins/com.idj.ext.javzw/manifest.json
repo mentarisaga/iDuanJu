@@ -1,0 +1,41 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "Jav中文（javzw.cyou）。分类由站点接口实时返回（仅 video 模块，与原 py 一致），列表/详情/搜索走 AES 加密 JSON 接口，播放为详情现取的 HLS 直链。由内置 py 蜘蛛改写。",
+  "entry": "javzw.js",
+  "id": "com.idj.ext.javzw",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "Jav中文",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "*.javzw.cyou"
+    ],
+    "login": false,
+    "media": [
+      "98jpg1.vip",
+      "98jpm3u8.vip",
+      "98cdn.vip"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javzw/manifest.json"
+  },
+  "version": "1.0.0"
+}

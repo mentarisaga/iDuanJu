@@ -1,0 +1,52 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "VJAV：日系 AV 影片库（KVS）；列表 /api/json/videos2（最新/最多观看/评分/最长/分类），搜索 /api/videos2.php，详情 /api/json/video/{id}.json，播放 /api/videofile.php 取自定义 base64 编码的 /get_file/ 直链（302 到 vc* CDN 的 faststart MP4）。5 个镜像域名（vjav1.sbs / vjav.icu / vjav1.top / vjav-com.icu / vjav-com.top）容灾。",
+  "entry": "vjav.js",
+  "id": "com.idj.bundled.vjav",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "VJAV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "vjav1.sbs",
+      "vjav.icu",
+      "vjav1.top",
+      "vjav-com.icu",
+      "vjav-com.top"
+    ],
+    "login": false,
+    "media": [
+      "vjav1.sbs",
+      "vjav.icu",
+      "vjav1.top",
+      "vjav-com.icu",
+      "vjav-com.top",
+      "*.vcwinford.cc",
+      "*.vcjuligi.com",
+      "*.vcmathe.com",
+      "*.vcsheaye.cc",
+      "*.vckeepw.top"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.vjav/manifest.json"
+  },
+  "version": "1.0.1"
+}

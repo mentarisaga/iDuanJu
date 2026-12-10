@@ -1,0 +1,57 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\n爱豆（aida3）：国产 / 传媒 / 日韩 / 欧美 / 动漫 / 免费专区六个分区，热门推荐、最近更新、视频精选三档排序，关键词搜索。站点的数据通道本身带加密，插件里已经把这一层处理掉；取流给 HLS 线路，免费区带解密密钥、VIP 区是明文切片。",
+  "entry": "aida3.js",
+  "id": "com.idj.ext.aida3",
+  "language": [
+    "zh",
+    "en",
+    "ja",
+    "ko"
+  ],
+  "minAppVersion": "1.5",
+  "name": "爱豆",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "ww7.aida3.xyz",
+      "w1.aido1.cc",
+      "w2.aido1.cc",
+      "*.aida3.xyz",
+      "w28.aida6.cyou",
+      "*.aida6.cyou",
+      "aidoucover.web.zaka.live"
+    ],
+    "login": false,
+    "media": [
+      "ww7.aida3.xyz",
+      "*.aida3.xyz",
+      "font1.ghjfg.shop",
+      "*.ghjfg.shop",
+      "ps1.vrvtn.shop",
+      "*.vrvtn.shop",
+      "ws1.lczzyr.top",
+      "*.lczzyr.top",
+      "aidoucover.web.zaka.live"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aida3/manifest.json"
+  },
+  "version": "1.0.4"
+}

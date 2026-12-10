@@ -1,0 +1,69 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\nKanAV（kanav.ad）：中文字幕、日本无码、国产、自拍流出、探花、主播、动漫里番共 13 个分类，关键词搜索，支持翻页。列表和详情直接读页面，取流把播放页里那层编码解成 m3u8 交给播放器，秒开不中转。",
+  "entry": "kanav.js",
+  "id": "com.idj.ext.kanav",
+  "language": [
+    "zh",
+    "en",
+    "ja",
+    "ko"
+  ],
+  "minAppVersion": "1.5",
+  "name": "KanAV",
+  "permissions": {
+    "cloudflare": true,
+    "http": [
+      "kanav.ad",
+      "www.kanav.ad",
+      "m3.kanav.fun",
+      "11yun.space",
+      "*.11yun.space",
+      "11yun.xyz",
+      "*.11yun.xyz",
+      "r2.11yun.space",
+      "cdn6.11yun.space",
+      "cdn9.11yun.space",
+      "cdn14.11yun.space",
+      "cdn16.11yun.space",
+      "cdn17.11yun.space",
+      "img.11yun.xyz"
+    ],
+    "login": false,
+    "media": [
+      "kanav.ad",
+      "www.kanav.ad",
+      "m3.kanav.fun",
+      "11yun.space",
+      "*.11yun.space",
+      "11yun.xyz",
+      "*.11yun.xyz",
+      "r2.11yun.space",
+      "cdn6.11yun.space",
+      "cdn9.11yun.space",
+      "cdn14.11yun.space",
+      "cdn16.11yun.space",
+      "cdn17.11yun.space",
+      "img.11yun.xyz"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.kanav/manifest.json"
+  },
+  "version": "1.0.5"
+}

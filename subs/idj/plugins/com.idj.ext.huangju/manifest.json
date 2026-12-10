@@ -1,0 +1,48 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "剧果（huangju.net）：最新 / 热门 / 成人 / 都市 / 青春等分类，关键词搜索。修复播放报「网络连接失败」：每次播放重新取签名、中转发布后回读校验并自动切备用通道、播放前实测片源分片连通性，连不上给出明确提示。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "huangju.js",
+  "id": "com.idj.ext.huangju",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "剧果",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "huangju.net",
+      "www.huangju.net",
+      "api.huangju.net",
+      "*.huangju.net",
+      "jgplay-m7q2.web.zaka.live",
+      "paste.rs"
+    ],
+    "login": false,
+    "media": [
+      "video.huangju.net",
+      "*.huangju.net",
+      "jgplay-m7q2.web.zaka.live",
+      "paste.rs"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.huangju/manifest.json"
+  },
+  "version": "1.0.5"
+}

@@ -1,0 +1,43 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "TaiAV（taiav.com）。6 个分类（无码/有码/国产AV/网红主播/热门视频/随机，与原 py 一致），播放走 /api/getmovie 接口现取 m3u8，master 清单在 play 内预解析到子清单。由内置 py 蜘蛛改写。",
+  "entry": "taiav.js",
+  "id": "com.idj.ext.taiav",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "TaiAV",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "taiav.com",
+      "img.louloufans.net"
+    ],
+    "login": false,
+    "media": [
+      "taiav.com",
+      "img.louloufans.net",
+      "v16cdn.snmovie.com",
+      "*.snmovie.com"
+    ],
+    "storage": false
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.taiav/manifest.json"
+  },
+  "version": "1.0.1"
+}

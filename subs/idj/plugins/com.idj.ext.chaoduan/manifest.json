@@ -1,0 +1,50 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "超短剧(chaoduan.net):AI成人短剧站,最新上线 / 热门 / 评分 / 集数最多 / 成人向 / 主流剧情 / 动漫风格 + 都市、校园、逆袭、古风、奇幻、禁忌、人妻、母子 8 个题材,关键词搜索,一次给全站结果。播放全程免登录:插件取到当集片源后直接交给播放器拉 CDN 上的 m3u8,画质原样。1.0.2 修好两处:同一部剧连着看时每集会回到第 1 集、部分剧点开提示打不开;现在一集一条会话、片源地址用前先校验有效性,失效自动重取。三条线路自动切换,片源地址本地缓存 40 分钟。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "chaoduan.js",
+  "id": "com.idj.ext.chaoduan",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "超短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "chaoduan.net",
+      "www.chaoduan.net",
+      "cdj6.com",
+      "www.cdj6.com",
+      "chaodj.vip",
+      "www.chaodj.vip",
+      "cdj2.com",
+      "www.cdj2.com",
+      "stream.megafile.media",
+      "*.megafile.media"
+    ],
+    "login": false,
+    "media": [
+      "stream.megafile.media",
+      "*.megafile.media"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.chaoduan/manifest.json"
+  },
+  "version": "1.0.4"
+}

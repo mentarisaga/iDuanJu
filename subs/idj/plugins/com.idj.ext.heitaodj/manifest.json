@@ -1,0 +1,52 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "【本插件由TG频道〖疾风VPN〗提供，频道号@jifengvpnchat】\n\n黑桃短剧（heitaodj.com）：成人向短剧站，MacCMS 系统，全站约 1470 部。\n\n播放：全站每一集的真实地址事先整理成片库，点集直接从片库取地址开播，不经过站点的确认页，也不会卡在弹窗上。\n\n内容：首页推荐 / 本周热播 / 最新更新混合首页，23 个题材分类（现代都市、古装传奇、仙侠玄幻、科幻脑洞、灵异悬疑、家庭纠葛、逆袭打脸、群芳后宫、宫廷权谋、武侠江湖、系统逆袭…），全部支持翻页；中文关键词搜索，支持翻页。\n\n播放：详情页按集列出，点哪集播哪集。片源是站点原画 HLS，每集独立地址，不用登录、没有 VIP 墙、没有试看限制。封面两套域名都直连，不带时效签名，不会像签名的图床那样过两个月集体裂图。\n\nv1.0.1：修复真机上点播报「取不到片源」的问题——宿主 App 会拦掉插件发出去的 Cookie 头，导致播放器页只返回 18+ 确认页。现在改成走自建片库（全站 1480 部 / 5061 集的真实播放地址），点哪集播哪集。\n\nv1.0.2：修选集——集号解析不再写死「剧号-线路-集号」三段式，末尾数字优先并按详情页的分集表校验；认不出集号时直接提示，不会再静默串成第 1 集。\n\nv1.0.3：修真机上报「这一集的编号没传过来」——play() 只读 id 拿不到集号，宿主是把集 id 放在 episodeId 里传的；现在先认 episodeId，再认 chapterId，最后认 id；分集表校验与不回落逻辑不变。",
+  "entry": "heitaodj.js",
+  "id": "com.idj.ext.heitaodj",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "黑桃短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "hetaoplay-k7m2.web.zaka.live",
+      "*.web.zaka.live",
+      "web.zaka.live",
+      "heitaodj.com",
+      "*.heitaodj.com",
+      "djqiepian.app",
+      "*.djqiepian.app"
+    ],
+    "login": false,
+    "media": [
+      "hetaoplay-k7m2.web.zaka.live",
+      "*.web.zaka.live",
+      "web.zaka.live",
+      "heitaodj.com",
+      "*.heitaodj.com",
+      "djqiepian.app",
+      "*.djqiepian.app"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "settings": [],
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.heitaodj/manifest.json"
+  },
+  "version": "1.0.3"
+}

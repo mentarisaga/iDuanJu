@@ -1,0 +1,57 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "高清仓库（MacCMS/stui 静态站直取）。12 个分类与内置蜘蛛硬编码表 1:1（日韩AV/国产系列/欧美/动漫/无码中文字幕/有码中文字幕/日本无码/日本有码/国产视频/吃瓜爆料/欧美高清/动漫剧情，实拉站点导航 id 逐项核对），域名池探活（gqck.net 随机子域 9 个依次探 /vodtype/8/、入口域名跟随跳转兜底、活域名存 storage 复用 30 分钟），列表卡片正则直取、详情即播放页内联 player_aaaa 明文 m3u8 直取、play 内主清单预解析；详情选集按本作 id 收窄（原蜘蛛全页扫 /vodplay/ 会把推荐卡误作选集，属蜘蛛本意修正，见 verdict）。由内置 jar 蜘蛛 ZakaGqckAmns 改写。",
+  "entry": "gqck.js",
+  "id": "com.idj.ext.gqck",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "高清仓库",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "*.gqck.net",
+      "gqck.net",
+      "gqck.cc",
+      "gqck.tv",
+      "www.gqck.net",
+      "*.hello3dmax.com",
+      "img.hello3dmax.com",
+      "ch.hello3dmax.com",
+      "*.nrck.cc",
+      "img1.nrck.cc"
+    ],
+    "login": false,
+    "media": [
+      "*.gqck.net",
+      "gqck.net",
+      "gqck.cc",
+      "gqck.tv",
+      "www.gqck.net",
+      "*.hello3dmax.com",
+      "img.hello3dmax.com",
+      "ch.hello3dmax.com",
+      "*.nrck.cc",
+      "img1.nrck.cc"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.gqck/manifest.json"
+  },
+  "version": "1.0.0"
+}

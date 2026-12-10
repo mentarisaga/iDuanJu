@@ -1,0 +1,53 @@
+{
+  "adult": true,
+  "author": {
+    "contact": "@jifengvpnchat",
+    "name": "疾风VPN"
+  },
+  "capabilities": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "description": "糯米短剧：热播/新剧/VIP/标签分类，关键词搜索与翻页；详情按集选集，播放走直链 m3u8（国内/国外双线路）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖疾风VPN〗@jifengvpnchat。",
+  "entry": "nuomi.js",
+  "id": "com.idj.bundled.nuomi",
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.5",
+  "name": "糯米短剧",
+  "permissions": {
+    "cloudflare": false,
+    "http": [
+      "4f1232983465fdg.jdvxgik.com",
+      "2563.mggr2.com",
+      "CKiELX.ws4ge.com",
+      "*.ws4ge.com",
+      "666996.drephjq.com",
+      "*.drephjq.com",
+      "98991.cg22d.com",
+      "*.cg22d.com"
+    ],
+    "login": false,
+    "media": [
+      "4f1232983465fdg.jdvxgik.com",
+      "2563.mggr2.com",
+      "CKiELX.ws4ge.com",
+      "*.ws4ge.com",
+      "666996.drephjq.com",
+      "*.drephjq.com",
+      "98991.cg22d.com",
+      "*.cg22d.com"
+    ],
+    "storage": true
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.nuomi/manifest.json"
+  },
+  "version": "1.0.1"
+}
