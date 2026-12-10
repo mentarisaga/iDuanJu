@@ -1,11 +1,13 @@
 name: Sync iDuanJu plugin subscription
 
-# 把 idj 插件订阅（含 131 个插件的 manifest 与入口脚本）镜像到 subs/idj/，并把地址改写为本仓库地址。
-# 安全原则：
+# 把 idj 插件订阅（含 131 个插件的 manifest 与入口脚本）镜像到 subs/idj/，并把地址改写为本仓库的 CDN 地址。
+# 长期运行的保障：
 #   - 只新增/更新文件，不删除任何已存在的插件目录（上游下架某个插件时本地保留，链接依旧可用）；
 #   - 同一 id 出现多条时合并为一条（保留版本号最高）；
 #   - 内容与仓库现有完全一致时不产生提交；
-#   - 订阅或插件服务器不可访问时整轮跳过，仓库现有内容保持不变。
+#   - 订阅或插件服务器不可访问时整轮跳过，仓库现有内容保持不变；
+#   - 有变更时自动刷新 jsDelivr 边缘缓存，避免 @main 分支 12 小时缓存造成的延迟；
+#   - 全程只用仓库自带的 GITHUB_TOKEN，不需要任何会过期的个人令牌。
 # 订阅地址（含 token）只存放在仓库 Secret 中，不写入仓库任何文件。
 
 on:
@@ -50,3 +52,25 @@ jobs:
           fi
           git commit -m "chore(sub): 同步 iDuanJu 插件订阅 $(date -u +%Y-%m-%dT%H:%MZ)"
           git push origin "HEAD:${{ github.event.repository.default_branch }}"
+
+      - name: 刷新 CDN 缓存
+        if: always()
+        run: |
+          LIST=/tmp/purge-list.txt
+          if [ ! -s "$LIST" ]; then
+            echo "本轮无文件变更，仅刷新订阅入口"
+            echo "subs/idj/sub.json" > "$LIST"
+          fi
+          BASE="https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@${{ github.event.repository.default_branch }}"
+          ok=0; fail=0
+          while IFS= read -r f; do
+            [ -n "$f" ] || continue
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 --retry 2 "${BASE}/${f}" || echo 000)
+            if [ "$code" = "200" ]; then
+              ok=$((ok+1))
+            else
+              fail=$((fail+1))
+              echo "::warning::缓存刷新失败（${code}）：${f}"
+            fi
+          done < "$LIST"
+          echo "缓存刷新：成功 ${ok} 个，失败 ${fail} 个（失败不影响仓库内容，下次同步会再次刷新）"
