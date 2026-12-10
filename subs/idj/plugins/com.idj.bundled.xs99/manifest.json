@@ -28,7 +28,7 @@
   "schema": 1,
   "type": "novel",
   "update": {
-    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xs99/manifest.json"
+    "url": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.xs99/manifest.json"
   },
   "version": "1.0.1"
 }

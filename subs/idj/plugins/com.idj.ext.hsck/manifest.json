@@ -513,7 +513,7 @@
   "settings": [],
   "type": "video",
   "update": {
-    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.hsck/manifest.json"
+    "url": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.hsck/manifest.json"
   },
   "version": "2.0.3"
 }

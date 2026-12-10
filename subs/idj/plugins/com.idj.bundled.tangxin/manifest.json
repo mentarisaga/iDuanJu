@@ -37,7 +37,7 @@
   "schema": 1,
   "type": "video",
   "update": {
-    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.tangxin/manifest.json"
+    "url": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.tangxin/manifest.json"
   },
   "version": "1.0.1"
 }

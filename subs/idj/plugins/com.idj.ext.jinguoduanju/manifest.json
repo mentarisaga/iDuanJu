@@ -44,7 +44,7 @@
   "settings": [],
   "type": "video",
   "update": {
-    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jinguoduanju/manifest.json"
+    "url": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.jinguoduanju/manifest.json"
   },
   "version": "1.3.4"
 }

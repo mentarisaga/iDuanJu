@@ -48,7 +48,7 @@
   "schema": 1,
   "type": "shortdrama",
   "update": {
-    "url": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.huangguo/manifest.json"
+    "url": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.huangguo/manifest.json"
   },
   "version": "1.1.7"
 }

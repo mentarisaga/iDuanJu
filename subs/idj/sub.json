@@ -5,7 +5,7 @@
     {
       "id": "com.idj.911bl",
       "name": "911爆料",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.911bl/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.911bl/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.12",
@@ -14,7 +14,7 @@
     {
       "id": "com.idj.bundled.321av",
       "name": "321AV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.321av/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.321av/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -23,7 +23,7 @@
     {
       "id": "com.idj.bundled.51duanju",
       "name": "51短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.51duanju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.51duanju/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.13",
@@ -32,7 +32,7 @@
     {
       "id": "com.idj.bundled.57duanju",
       "name": "57短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.57duanju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.57duanju/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.11",
@@ -41,7 +41,7 @@
     {
       "id": "com.idj.bundled.6chua",
       "name": "6chua",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.6chua/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.6chua/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -50,7 +50,7 @@
     {
       "id": "com.idj.bundled.91duanju",
       "name": "91短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.91duanju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.91duanju/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.15",
@@ -59,7 +59,7 @@
     {
       "id": "com.idj.bundled.91porn",
       "name": "91Porn",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.91porn/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.91porn/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.20",
@@ -68,7 +68,7 @@
     {
       "id": "com.idj.bundled.avdb",
       "name": "AVDB",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.avdb/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.avdb/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.6",
@@ -77,7 +77,7 @@
     {
       "id": "com.idj.bundled.avjb",
       "name": "爱薇社区",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.avjb/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.avjb/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -86,7 +86,7 @@
     {
       "id": "com.idj.bundled.avjoy",
       "name": "AVJOY",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.avjoy/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.avjoy/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -95,7 +95,7 @@
     {
       "id": "com.idj.bundled.bulun",
       "name": "海角乱伦",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.bulun/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.bulun/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.5",
@@ -104,7 +104,7 @@
     {
       "id": "com.idj.bundled.caoliu",
       "name": "草榴社区",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.caoliu/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.caoliu/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -113,7 +113,7 @@
     {
       "id": "com.idj.bundled.douyinship",
       "name": "抖阴视频",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.douyinship/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.douyinship/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -122,7 +122,7 @@
     {
       "id": "com.idj.bundled.duanju84",
       "name": "短剧巴士",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.duanju84/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.duanju84/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -131,7 +131,7 @@
     {
       "id": "com.idj.bundled.duodu",
       "name": "多读短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.duodu/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.duodu/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -140,7 +140,7 @@
     {
       "id": "com.idj.bundled.fenghuang",
       "name": "凤凰短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.fenghuang/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.fenghuang/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -149,7 +149,7 @@
     {
       "id": "com.idj.bundled.footballlive",
       "name": "足球直播",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.footballlive/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.footballlive/manifest.json",
       "type": "video",
       "adult": false,
       "version": "1.0.3",
@@ -158,7 +158,7 @@
     {
       "id": "com.idj.bundled.guoguo",
       "name": "果果短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.guoguo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.guoguo/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -167,7 +167,7 @@
     {
       "id": "com.idj.bundled.hanxiaoquan",
       "name": "韩小圈",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hanxiaoquan/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.hanxiaoquan/manifest.json",
       "type": "video",
       "adult": false,
       "version": "1.0.2",
@@ -176,7 +176,7 @@
     {
       "id": "com.idj.bundled.hanxiucao",
       "name": "含羞草",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hanxiucao/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.hanxiucao/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.1.0",
@@ -185,7 +185,7 @@
     {
       "id": "com.idj.bundled.heiliao51",
       "name": "51黑料",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.heiliao51/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.heiliao51/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -194,7 +194,7 @@
     {
       "id": "com.idj.bundled.hohoj",
       "name": "HoHo",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hohoj/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.hohoj/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -203,7 +203,7 @@
     {
       "id": "com.idj.bundled.hongguo",
       "name": "疾风红果",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hongguo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.hongguo/manifest.json",
       "type": "shortdrama",
       "adult": false,
       "version": "1.1.17",
@@ -212,7 +212,7 @@
     {
       "id": "com.idj.bundled.huangguaduanju",
       "name": "黄瓜短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.huangguaduanju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.huangguaduanju/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.7",
@@ -221,7 +221,7 @@
     {
       "id": "com.idj.bundled.huanghuo",
       "name": "黄火短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.huanghuo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.huanghuo/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -230,7 +230,7 @@
     {
       "id": "com.idj.bundled.huangtao",
       "name": "黄桃短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.huangtao/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.huangtao/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -239,7 +239,7 @@
     {
       "id": "com.idj.bundled.hudie",
       "name": "南瓜影视",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.hudie/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.hudie/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -248,7 +248,7 @@
     {
       "id": "com.idj.bundled.javhd",
       "name": "JAVHD",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.javhd/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.javhd/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.5",
@@ -257,7 +257,7 @@
     {
       "id": "com.idj.bundled.kafeizhibo",
       "name": "咖啡体育",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.kafeizhibo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.kafeizhibo/manifest.json",
       "type": "video",
       "adult": false,
       "version": "1.0.7",
@@ -266,7 +266,7 @@
     {
       "id": "com.idj.bundled.kuaigan",
       "name": "快感研究所",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.kuaigan/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.kuaigan/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -275,7 +275,7 @@
     {
       "id": "com.idj.bundled.lizhi",
       "name": "荔枝短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.lizhi/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.lizhi/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -284,7 +284,7 @@
     {
       "id": "com.idj.bundled.mitao",
       "name": "蜜桃视频",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.mitao/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.mitao/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -293,7 +293,7 @@
     {
       "id": "com.idj.bundled.noyboiwy",
       "name": "汽水短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.noyboiwy/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.noyboiwy/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.9",
@@ -302,7 +302,7 @@
     {
       "id": "com.idj.bundled.nuomi",
       "name": "糯米短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.nuomi/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.nuomi/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -311,7 +311,7 @@
     {
       "id": "com.idj.bundled.one",
       "name": "ONE一个",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.one/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.one/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -320,7 +320,7 @@
     {
       "id": "com.idj.bundled.ppp",
       "name": "亚洲素人",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.ppp/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.ppp/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.6",
@@ -329,7 +329,7 @@
     {
       "id": "com.idj.bundled.qiyoushe",
       "name": "妻友社",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.qiyoushe/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.qiyoushe/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -338,7 +338,7 @@
     {
       "id": "com.idj.bundled.seht",
       "name": "色花堂",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.seht/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.seht/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.4",
@@ -347,7 +347,7 @@
     {
       "id": "com.idj.bundled.shenye",
       "name": "深夜短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.shenye/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.shenye/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.10",
@@ -356,7 +356,7 @@
     {
       "id": "com.idj.bundled.shufu",
       "name": "熟妇天堂",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.shufu/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.shufu/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -365,7 +365,7 @@
     {
       "id": "com.idj.bundled.ssis",
       "name": "SSIS1",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.ssis/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.ssis/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -374,7 +374,7 @@
     {
       "id": "com.idj.bundled.tangtoutiao",
       "name": "汤头条",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.tangtoutiao/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.tangtoutiao/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -383,7 +383,7 @@
     {
       "id": "com.idj.bundled.tangxin",
       "name": "糖心Vlog",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.tangxin/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.tangxin/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -392,7 +392,7 @@
     {
       "id": "com.idj.bundled.vjav",
       "name": "VJAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.vjav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.vjav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -401,7 +401,7 @@
     {
       "id": "com.idj.bundled.waimaiyuans",
       "name": "外卖媛AV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.waimaiyuans/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.waimaiyuans/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -410,7 +410,7 @@
     {
       "id": "com.idj.bundled.whos",
       "name": "Whos.tv",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.whos/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.whos/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.4",
@@ -419,7 +419,7 @@
     {
       "id": "com.idj.bundled.wowxxx",
       "name": "WOWXXX",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.wowxxx/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.wowxxx/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.2.0",
@@ -428,7 +428,7 @@
     {
       "id": "com.idj.bundled.xbookcn",
       "name": "xbook小说",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xbookcn/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.xbookcn/manifest.json",
       "type": "novel",
       "adult": true,
       "version": "1.0.0",
@@ -437,7 +437,7 @@
     {
       "id": "com.idj.bundled.xiangjiao",
       "name": "香蕉短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xiangjiao/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.xiangjiao/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -446,7 +446,7 @@
     {
       "id": "com.idj.bundled.xiaokonglong",
       "name": "恐龙短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xiaokonglong/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.xiaokonglong/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -455,7 +455,7 @@
     {
       "id": "com.idj.bundled.xiaotang",
       "name": "小唐短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xiaotang/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.xiaotang/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -464,7 +464,7 @@
     {
       "id": "com.idj.bundled.xifan",
       "name": "喜番短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xifan/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.xifan/manifest.json",
       "type": "video",
       "adult": false,
       "version": "1.0.7",
@@ -473,7 +473,7 @@
     {
       "id": "com.idj.bundled.xigua",
       "name": "西瓜短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xigua/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.xigua/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -482,7 +482,7 @@
     {
       "id": "com.idj.bundled.xs99",
       "name": "99小说",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.xs99/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.xs99/manifest.json",
       "type": "novel",
       "adult": true,
       "version": "1.0.1",
@@ -491,7 +491,7 @@
     {
       "id": "com.idj.bundled.youliao",
       "name": "有料视频",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.youliao/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.youliao/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.1.0",
@@ -500,7 +500,7 @@
     {
       "id": "com.idj.bundled.youzidj",
       "name": "柚子短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.youzidj/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.youzidj/manifest.json",
       "type": "video",
       "adult": true,
       "version": "2.0.1",
@@ -509,7 +509,7 @@
     {
       "id": "com.idj.bundled.yyduanju",
       "name": "YY短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.yyduanju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.yyduanju/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -518,7 +518,7 @@
     {
       "id": "com.idj.bundled.zrfme",
       "name": "ZRF聚合",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.bundled.zrfme/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.bundled.zrfme/manifest.json",
       "type": "video",
       "adult": false,
       "version": "1.0.5",
@@ -527,7 +527,7 @@
     {
       "id": "com.idj.ext.18av",
       "name": "18AV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.18av/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.18av/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -536,7 +536,7 @@
     {
       "id": "com.idj.ext.591av",
       "name": "591AV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.591av/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.591av/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -545,7 +545,7 @@
     {
       "id": "com.idj.ext.ai2026",
       "name": "2026短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.ai2026/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.ai2026/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -554,7 +554,7 @@
     {
       "id": "com.idj.ext.ai2048",
       "name": "2048AI",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.ai2048/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.ai2048/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -563,7 +563,7 @@
     {
       "id": "com.idj.ext.ai4k",
       "name": "4K短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.ai4k/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.ai4k/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -572,7 +572,7 @@
     {
       "id": "com.idj.ext.aida3",
       "name": "爱豆",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aida3/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.aida3/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.4",
@@ -581,7 +581,7 @@
     {
       "id": "com.idj.ext.aidj",
       "name": "短剧AV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aidj/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.aidj/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -590,7 +590,7 @@
     {
       "id": "com.idj.ext.aiduanju",
       "name": "短剧大全",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aiduanju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.aiduanju/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -599,7 +599,7 @@
     {
       "id": "com.idj.ext.aiguo",
       "name": "爱果短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aiguo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.aiguo/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.9",
@@ -608,7 +608,7 @@
     {
       "id": "com.idj.ext.aipornx",
       "name": "AiPorn",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.aipornx/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.aipornx/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -617,7 +617,7 @@
     {
       "id": "com.idj.ext.avbigplat",
       "name": "AV大平台",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.avbigplat/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.avbigplat/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -626,7 +626,7 @@
     {
       "id": "com.idj.ext.avtoday",
       "name": "AV Today",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.avtoday/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.avtoday/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -635,7 +635,7 @@
     {
       "id": "com.idj.ext.avyanjiuyuan",
       "name": "AV研究院",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.avyanjiuyuan/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.avyanjiuyuan/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -644,7 +644,7 @@
     {
       "id": "com.idj.ext.chaoduan",
       "name": "超短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.chaoduan/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.chaoduan/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.4",
@@ -653,7 +653,7 @@
     {
       "id": "com.idj.ext.chaoliu",
       "name": "潮流AV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.chaoliu/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.chaoliu/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.3.7",
@@ -662,7 +662,7 @@
     {
       "id": "com.idj.ext.chengguo",
       "name": "橙果短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.chengguo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.chengguo/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.4",
@@ -671,7 +671,7 @@
     {
       "id": "com.idj.ext.dage",
       "name": "大哥视频",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.dage/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.dage/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -680,7 +680,7 @@
     {
       "id": "com.idj.ext.dj69",
       "name": "69短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.dj69/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.dj69/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -689,7 +689,7 @@
     {
       "id": "com.idj.ext.djwo",
       "name": "短剧窝",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.djwo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.djwo/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.6",
@@ -698,7 +698,7 @@
     {
       "id": "com.idj.ext.dsav",
       "name": "DSAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.dsav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.dsav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.6",
@@ -707,7 +707,7 @@
     {
       "id": "com.idj.ext.dsd",
       "name": "帝果",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.dsd/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.dsd/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.1.4",
@@ -716,7 +716,7 @@
     {
       "id": "com.idj.ext.duanjuhe",
       "name": "短剧合集",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.duanjuhe/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.duanjuhe/manifest.json",
       "type": "video",
       "adult": false,
       "version": "1.0.3",
@@ -725,7 +725,7 @@
     {
       "id": "com.idj.ext.duanjuone",
       "name": "短剧one",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.duanjuone/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.duanjuone/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -734,7 +734,7 @@
     {
       "id": "com.idj.ext.eporner",
       "name": "Eporner",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.eporner/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.eporner/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -743,7 +743,7 @@
     {
       "id": "com.idj.ext.fuchou",
       "name": "妇愁者联盟",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.fuchou/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.fuchou/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -752,7 +752,7 @@
     {
       "id": "com.idj.ext.gqck",
       "name": "高清仓库",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.gqck/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.gqck/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -761,7 +761,7 @@
     {
       "id": "com.idj.ext.hanime1",
       "name": "Hanime1",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.hanime1/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.hanime1/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.4",
@@ -770,7 +770,7 @@
     {
       "id": "com.idj.ext.heitaodj",
       "name": "黑桃短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.heitaodj/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.heitaodj/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -779,7 +779,7 @@
     {
       "id": "com.idj.ext.hl365",
       "name": "黑料不打烊",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.hl365/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.hl365/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -788,7 +788,7 @@
     {
       "id": "com.idj.ext.hsck",
       "name": "黄色仓库",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.hsck/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.hsck/manifest.json",
       "type": "video",
       "adult": true,
       "version": "2.0.3",
@@ -797,7 +797,7 @@
     {
       "id": "com.idj.ext.huangju",
       "name": "剧果",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.huangju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.huangju/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.5",
@@ -806,7 +806,7 @@
     {
       "id": "com.idj.ext.insav",
       "name": "INSAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.insav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.insav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -815,7 +815,7 @@
     {
       "id": "com.idj.ext.jable",
       "name": "Jable",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jable/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.jable/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.7",
@@ -824,7 +824,7 @@
     {
       "id": "com.idj.ext.jav380",
       "name": "无码JAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jav380/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.jav380/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -833,7 +833,7 @@
     {
       "id": "com.idj.ext.jav777",
       "name": "JAV777",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jav777/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.jav777/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -842,7 +842,7 @@
     {
       "id": "com.idj.ext.javday",
       "name": "JAVDAY",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javday/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.javday/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -851,7 +851,7 @@
     {
       "id": "com.idj.ext.javmap",
       "name": "日本AV大全",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javmap/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.javmap/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -860,7 +860,7 @@
     {
       "id": "com.idj.ext.javmenu",
       "name": "女优大全",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javmenu/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.javmenu/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -869,7 +869,7 @@
     {
       "id": "com.idj.ext.javmix",
       "name": "Javmix",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javmix/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.javmix/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -878,7 +878,7 @@
     {
       "id": "com.idj.ext.javtiful",
       "name": "JavTiful",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javtiful/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.javtiful/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.7.3",
@@ -887,7 +887,7 @@
     {
       "id": "com.idj.ext.javzw",
       "name": "Jav中文",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.javzw/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.javzw/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -896,7 +896,7 @@
     {
       "id": "com.idj.ext.jinguo",
       "name": "金果短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jinguo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.jinguo/manifest.json",
       "type": "shortdrama",
       "adult": true,
       "version": "1.0.0",
@@ -905,7 +905,7 @@
     {
       "id": "com.idj.ext.jinguoduanju",
       "name": "禁果短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.jinguoduanju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.jinguoduanju/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.3.4",
@@ -914,7 +914,7 @@
     {
       "id": "com.idj.ext.kanav",
       "name": "KanAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.kanav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.kanav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.5",
@@ -923,7 +923,7 @@
     {
       "id": "com.idj.ext.kissjav",
       "name": "KissJAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.kissjav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.kissjav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -932,7 +932,7 @@
     {
       "id": "com.idj.ext.madou",
       "name": "麻豆社",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.madou/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.madou/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.10",
@@ -941,7 +941,7 @@
     {
       "id": "com.idj.ext.memojav",
       "name": "MemoJav",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.memojav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.memojav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -950,7 +950,7 @@
     {
       "id": "com.idj.ext.missav",
       "name": "MissAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.missav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.missav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.3",
@@ -959,7 +959,7 @@
     {
       "id": "com.idj.ext.pornhub",
       "name": "Pornhub",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.pornhub/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.pornhub/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -968,7 +968,7 @@
     {
       "id": "com.idj.ext.qmdj",
       "name": "七猫短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.qmdj/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.qmdj/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -977,7 +977,7 @@
     {
       "id": "com.idj.ext.shaofu",
       "name": "少妇短剧AV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.shaofu/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.shaofu/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -986,7 +986,7 @@
     {
       "id": "com.idj.ext.supjav",
       "name": "SupJav",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.supjav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.supjav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.2.3",
@@ -995,7 +995,7 @@
     {
       "id": "com.idj.ext.taiav",
       "name": "TaiAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.taiav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.taiav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -1004,7 +1004,7 @@
     {
       "id": "com.idj.ext.topjav",
       "name": "TopJAV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.topjav/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.topjav/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -1013,7 +1013,7 @@
     {
       "id": "com.idj.ext.xnxx",
       "name": "XNXX",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.xnxx/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.xnxx/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -1022,7 +1022,7 @@
     {
       "id": "com.idj.ext.xvideos",
       "name": "XVideos",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.xvideos/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.xvideos/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -1031,7 +1031,7 @@
     {
       "id": "com.idj.ext.yeguo",
       "name": "野果",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.yeguo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.yeguo/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.2.10",
@@ -1040,7 +1040,7 @@
     {
       "id": "com.idj.ext.yesheai",
       "name": "夜社短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.yesheai/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.yesheai/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.4",
@@ -1049,7 +1049,7 @@
     {
       "id": "com.idj.ext.yiren",
       "name": "伊人AV",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.idj.ext.yiren/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.idj.ext.yiren/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
@@ -1058,7 +1058,7 @@
     {
       "id": "com.iduanju.hp.huangdou",
       "name": "黄豆短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.huangdou/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.hp.huangdou/manifest.json",
       "type": "shortdrama",
       "adult": true,
       "version": "1.0.6",
@@ -1067,7 +1067,7 @@
     {
       "id": "com.iduanju.hp.popkontv-shortvideo",
       "name": "韩国Pop",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.popkontv-shortvideo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.hp.popkontv-shortvideo/manifest.json",
       "type": "shortdrama",
       "adult": true,
       "version": "1.0.1",
@@ -1076,7 +1076,7 @@
     {
       "id": "com.iduanju.hp.rouvideo",
       "name": "肉视频",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.rouvideo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.hp.rouvideo/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.2",
@@ -1085,7 +1085,7 @@
     {
       "id": "com.iduanju.hp.rouvideo-drama",
       "name": "肉短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.rouvideo-drama/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.hp.rouvideo-drama/manifest.json",
       "type": "shortdrama",
       "adult": true,
       "version": "1.0.3",
@@ -1094,7 +1094,7 @@
     {
       "id": "com.iduanju.hp.soop-shortvideo",
       "name": "SOOP",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.hp.soop-shortvideo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.hp.soop-shortvideo/manifest.json",
       "type": "shortdrama",
       "adult": true,
       "version": "1.0.1",
@@ -1103,7 +1103,7 @@
     {
       "id": "com.iduanju.huangguo",
       "name": "黄果短剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.huangguo/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.huangguo/manifest.json",
       "type": "shortdrama",
       "adult": true,
       "version": "1.1.7",
@@ -1112,7 +1112,7 @@
     {
       "id": "com.iduanju.music.catalog",
       "name": "全平台音乐目录（洛雪伴侣）",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.catalog/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.music.catalog/manifest.json",
       "type": "music",
       "adult": false,
       "version": "1.0.1",
@@ -1121,7 +1121,7 @@
     {
       "id": "com.iduanju.music.kugou",
       "name": "酷狗音乐",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.kugou/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.music.kugou/manifest.json",
       "type": "music",
       "adult": false,
       "version": "1.0.0",
@@ -1130,7 +1130,7 @@
     {
       "id": "com.iduanju.music.netease",
       "name": "网易云音乐",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.netease/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.music.netease/manifest.json",
       "type": "music",
       "adult": false,
       "version": "1.0.1",
@@ -1139,7 +1139,7 @@
     {
       "id": "com.iduanju.music.qishui",
       "name": "汽水音乐",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.qishui/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.music.qishui/manifest.json",
       "type": "music",
       "adult": false,
       "version": "1.0.2",
@@ -1148,7 +1148,7 @@
     {
       "id": "com.iduanju.music.qq",
       "name": "QQ 音乐",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.music.qq/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.music.qq/manifest.json",
       "type": "music",
       "adult": false,
       "version": "1.0.1",
@@ -1157,7 +1157,7 @@
     {
       "id": "com.iduanju.novel.fanqie",
       "name": "番茄小说",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.novel.fanqie/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.novel.fanqie/manifest.json",
       "type": "novel",
       "adult": false,
       "version": "1.0.1",
@@ -1166,7 +1166,7 @@
     {
       "id": "com.iduanju.video.thdh",
       "name": "探花视频",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.iduanju.video.thdh/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.iduanju.video.thdh/manifest.json",
       "type": "video",
       "adult": true,
       "version": "1.0.1",
@@ -1175,7 +1175,7 @@
     {
       "id": "com.zaka.qqmanju",
       "name": "火龙漫剧",
-      "manifest": "https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/plugins/com.zaka.qqmanju/manifest.json",
+      "manifest": "https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/plugins/com.zaka.qqmanju/manifest.json",
       "type": "shortdrama",
       "adult": false,
       "version": "1.0.4",
