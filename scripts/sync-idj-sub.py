@@ -8,6 +8,7 @@ import urllib.request
 
 SUB_URL = os.environ.get("IDJ_SUB_URL", "").strip()
 RAW_BASE = os.environ.get("RAW_BASE", "").rstrip("/")
+PURGE_LIST = os.environ.get("PURGE_LIST", "/tmp/purge-list.txt")
 ROOT = pathlib.Path("subs/idj")
 PLUGINS = ROOT / "plugins"
 UA = {"User-Agent": "idj-sub-mirror/1.0", "Accept": "*/*"}
@@ -113,14 +114,14 @@ def main():
             manifest["update"]["url"] = f"{RAW_BASE}/{rel_dir}/manifest.json"
         serialized = json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True).encode("utf-8")
         if write_if_changed(PLUGINS / pid / "manifest.json", serialized):
-            changed.append(f"{pid}/manifest.json")
+            changed.append(f"subs/idj/{rel_dir}/manifest.json")
         else:
             unchanged += 1
         for name, data in payload.items():
             if data is None:
                 continue
             if write_if_changed(PLUGINS / pid / name, data):
-                changed.append(f"{pid}/{name}")
+                changed.append(f"subs/idj/{rel_dir}/{name}")
             else:
                 unchanged += 1
 
@@ -144,7 +145,12 @@ def main():
     }
     body = json.dumps(index, ensure_ascii=False, indent=2, sort_keys=False).encode("utf-8")
     if write_if_changed(ROOT / "sub.json", body):
-        changed.append("sub.json")
+        changed.append("subs/idj/sub.json")
+
+    if changed:
+        pathlib.Path(PURGE_LIST).write_text("\n".join(changed) + "\n", encoding="utf-8")
+    elif pathlib.Path(PURGE_LIST).exists():
+        pathlib.Path(PURGE_LIST).unlink()
 
     print(f"镜像插件 {len(mirrored)} 个（源订阅 {len(source)} 条），本次变更 {len(changed)} 个文件，未变 {unchanged} 个，跳过 {len(skipped)} 个")
     if skipped:
