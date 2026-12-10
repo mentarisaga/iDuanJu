@@ -141,7 +141,6 @@ def main():
         "count": len(mirrored),
         "plugins": mirrored,
         "cms": sub.get("cms") or [],
-        "mirror": {"source": "upstream", "synced_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())},
     }
     body = json.dumps(index, ensure_ascii=False, indent=2, sort_keys=False).encode("utf-8")
     if write_if_changed(ROOT / "sub.json", body):
