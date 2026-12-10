@@ -29,6 +29,7 @@ concurrency:
 
 env:
   UPSTREAM_REPO: my-name-is-alan/iDuanJu
+  GH_REPO: ${{ github.repository }}
 
 jobs:
   mirror:
@@ -97,7 +98,7 @@ jobs:
 
             if ! gh release view "${tag}" >/dev/null 2>&1; then
               jq -r '.body // ""' <<<"${rel}" > body.md
-              args=(--title "${rname}" --notes-file body.md --verify-tag)
+              args=(--title "${rname}" --notes-file body.md)
               [ "${pre}" = "true" ] && args+=(--prerelease)
               if gh release create "${tag}" "${args[@]}"; then
                 echo "已创建 Release ${tag}"
