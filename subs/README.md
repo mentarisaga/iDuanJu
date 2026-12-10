@@ -5,6 +5,12 @@
 ## 订阅地址
 
 ```
+https://cdn.jsdelivr.net/gh/mentarisaga/iDuanJu@main/subs/idj/sub.json
+```
+
+备用（GitHub 原生直链，jsDelivr 不可达时换用，内容相同）：
+
+```
 https://raw.githubusercontent.com/mentarisaga/iDuanJu/main/subs/idj/sub.json
 ```
 
@@ -23,6 +29,7 @@ subs/idj/
 - 工作流：`.github/workflows/sync-idj-sub.yml`，每 6 小时一次（UTC 分钟 13，北京时间 02:13 / 08:13 / 14:13 / 20:13），也可手动 Run workflow
 - 源订阅地址（含 token）只存放在仓库 Secret `IDJ_SUB_URL`，不写入仓库任何文件
 - 脚本：`scripts/sync-idj-sub.py`
+- 清单与脚本地址默认改写为 jsDelivr 前缀（`RAW_BASE`）；换 CDN 只需改这一个环境变量再跑一次
 
 | 情况 | 行为 |
 | --- | --- |
@@ -35,4 +42,4 @@ subs/idj/
 ## 说明
 
 - 入口脚本内部的接口地址指向插件自己的站点，这部分无法改写；镜像保证的是「订阅与插件清单、入口代码不会因为上游删库而消失」。
-- 若所在网络无法访问 `raw.githubusercontent.com`，可把工作流里的 `RAW_BASE` 换成 jsDelivr 前缀后重跑一次，全部清单与脚本地址会一并改写。
+- jsDelivr 对 `@main` 分支的文件有缓存（最长约 12 小时），订阅更新后 App 可能延迟一段时间才看到新版本；需要立刻生效时改用上面的 raw 备用地址，或把 `RAW_BASE` 改回 raw 前缀重跑一次。
