@@ -1,0 +1,139 @@
+name: Mirror upstream release assets
+
+# 上游发版后，把 Release 资产（apk/dmg/exe/zip/ipa 等）自动搬运到本仓库的同名 Release。
+# 安全原则：
+#   - 只新增 Release / 资产，不删除任何已有 Release 或资产；
+#   - 同名同大小的资产直接跳过，只有大小不同时才覆盖（上游重新上传）；
+#   - 上游不可访问（删库、改名、私有化）时直接跳过，本仓库现有 Release 不受影响。
+
+on:
+  schedule:
+    - cron: "37 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      releases:
+        description: "检查最近多少个上游 Release（0 = 全部，默认 2）"
+        required: false
+        default: "2"
+      tag:
+        description: "只处理指定标签（留空则按上面的数量处理）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-upstream-release
+  cancel-in-progress: false
+
+env:
+  UPSTREAM_REPO: my-name-is-alan/iDuanJu
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: 拉取上游 Release 列表
+        id: probe
+        run: |
+          code=$(curl -sS -o upstream_releases.json -w '%{http_code}' --max-time 30 \
+            -H 'Accept: application/vnd.github+json' \
+            -H 'User-Agent: iDuanJu-release-mirror' \
+            "https://api.github.com/repos/${UPSTREAM_REPO}/releases?per_page=100" || echo 000)
+          echo "upstream_http=${code}"
+          if [ "${code}" != "200" ]; then
+            echo "::warning::上游不可访问（HTTP ${code}），本次跳过，本仓库现有 Release 保持不变"
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "上游 Release 数量：$(jq '[.[] | select(.draft == false)] | length' upstream_releases.json)"
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 计算本次要处理的 Release
+        if: steps.probe.outputs.ok == '1'
+        id: pick
+        run: |
+          n="${{ github.event.inputs.releases }}"; n="${n:-2}"
+          tag="${{ github.event.inputs.tag }}"
+          if [ -n "${tag}" ]; then
+            jq -c --arg t "${tag}" '[.[] | select(.tag_name == $t and .draft == false)]' upstream_releases.json > picked.json
+          elif [ "${n}" = "0" ]; then
+            jq -c '[.[] | select(.draft == false)]' upstream_releases.json > picked.json
+          else
+            jq -c --argjson n "${n}" '[.[] | select(.draft == false)][0:$n]' upstream_releases.json > picked.json
+          fi
+          echo "本次处理 $(jq 'length' picked.json) 个 Release："
+          jq -r '.[] | "  - \(.tag_name)  资产 \(.assets | length) 个 / \((.assets | map(.size) | add // 0) / 1048576 | floor) MB"' picked.json
+
+      - name: 逐个搬运资产
+        if: steps.probe.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          OUR="${GITHUB_REPOSITORY}"
+          mkdir -p dl
+          added=0; skipped=0; failed=0
+
+          while IFS= read -r rel; do
+            tag=$(jq -r '.tag_name' <<<"${rel}")
+            rname=$(jq -r '.name // .tag_name' <<<"${rel}")
+            pre=$(jq -r '.prerelease' <<<"${rel}")
+            echo "==== ${tag} ===="
+
+            if ! gh api "repos/${OUR}/git/ref/tags/${tag}" >/dev/null 2>&1; then
+              up_sha=$(curl -sS --max-time 30 -H 'Accept: application/vnd.github+json' \
+                "https://api.github.com/repos/${UPSTREAM_REPO}/git/ref/tags/${tag}" | jq -r '.object.sha // empty')
+              if [ -n "${up_sha}" ]; then
+                gh api -X POST "repos/${OUR}/git/refs" -f "ref=refs/tags/${tag}" -f "sha=${up_sha}" >/dev/null 2>&1 || true
+              fi
+            fi
+            if ! gh api "repos/${OUR}/git/ref/tags/${tag}" >/dev/null 2>&1; then
+              echo "::warning::本仓库缺少标签 ${tag} 且无法补建，跳过该 Release（等下一轮同步后重试）"
+              continue
+            fi
+
+            if ! gh release view "${tag}" >/dev/null 2>&1; then
+              jq -r '.body // ""' <<<"${rel}" > body.md
+              args=(--title "${rname}" --notes-file body.md --verify-tag)
+              [ "${pre}" = "true" ] && args+=(--prerelease)
+              if gh release create "${tag}" "${args[@]}"; then
+                echo "已创建 Release ${tag}"
+              else
+                echo "::warning::创建 Release ${tag} 失败，跳过"
+                failed=$((failed+1)); continue
+              fi
+            fi
+
+            jq -r '.assets[] | [.name, (.size|tostring), .browser_download_url] | @tsv' <<<"${rel}" > assets.tsv
+            while IFS=$'\t' read -r name size url; do
+              [ -n "${name}" ] || continue
+              local_size=$(gh release view "${tag}" --json assets --jq ".assets[] | select(.name == \"${name}\") | .size" 2>/dev/null | head -1)
+              if [ "${local_size}" = "${size}" ]; then
+                echo "  跳过已存在：${name}"
+                skipped=$((skipped+1)); continue
+              fi
+              echo "  下载：${name}（$((size/1048576)) MB）"
+              if ! curl -sSL --retry 3 --retry-delay 5 --max-time 2400 -o "dl/${name}" "${url}"; then
+                echo "::warning::下载失败：${name}"; failed=$((failed+1)); rm -f "dl/${name}"; continue
+              fi
+              got=$(stat -c%s "dl/${name}")
+              if [ "${got}" != "${size}" ]; then
+                echo "::warning::体积不符（期望 ${size} 实际 ${got}）：${name}"; failed=$((failed+1)); rm -f "dl/${name}"; continue
+              fi
+              clobber=""
+              [ -n "${local_size}" ] && clobber="--clobber"
+              if gh release upload "${tag}" "dl/${name}" ${clobber}; then
+                echo "  已上传：${name}"
+                added=$((added+1))
+              else
+                echo "::warning::上传失败：${name}"; failed=$((failed+1))
+              fi
+              rm -f "dl/${name}"
+            done < assets.tsv
+          done < <(jq -c '.[]' picked.json)
+
+          echo "搬运完成：新增 ${added}，跳过 ${skipped}，失败 ${failed}"
+          [ "${failed}" -eq 0 ] || echo "::warning::有 ${failed} 个资产处理失败，下轮会重试"
