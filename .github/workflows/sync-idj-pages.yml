@@ -1,0 +1,48 @@
+name: Sync idj-plugins Pages
+
+# 把 my-name-is-alan.github.io/idj-plugins 的订阅索引与插件包（.idjplugin）镜像到 subs/pages/，地址改写为本仓库直链。
+# 安全原则：只新增/更新文件，不删除已存在的插件包（上游下架时本地保留，链接依旧可用）；
+# 同 id 合并保留版本号最高；内容无变化不提交；上游不可访问时整轮跳过，仓库内容保持不变。
+
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-idj-pages
+  cancel-in-progress: false
+
+env:
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 镜像订阅索引与插件包
+        env:
+          PAGES_SRC: https://my-name-is-alan.github.io/idj-plugins
+          RAW_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}/subs/pages
+        run: python3 scripts/mirror-idj-pages.py
+
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A subs/pages
+          if git diff --cached --quiet; then
+            echo "订阅内容无变化，不产生提交"
+            exit 0
+          fi
+          git commit -m "chore(pages): 同步 idj-plugins 订阅 $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin "HEAD:${{ github.event.repository.default_branch }}"
