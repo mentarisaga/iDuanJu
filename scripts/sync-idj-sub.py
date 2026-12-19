@@ -8,6 +8,7 @@ import urllib.request
 
 SUB_URL = os.environ.get("IDJ_SUB_URL", "").strip()
 RAW_BASE = os.environ.get("RAW_BASE", "").rstrip("/")
+RAW_TOKEN = os.environ.get("RAW_TOKEN", "").strip()
 PURGE_LIST = os.environ.get("PURGE_LIST", "/tmp/purge-list.txt")
 ROOT = pathlib.Path("subs/idj")
 PLUGINS = ROOT / "plugins"
@@ -25,6 +26,11 @@ def fetch(url, retries=3, timeout=40):
             last = exc
             time.sleep(2 * (i + 1))
     raise last
+
+
+def raw_url(path):
+    base = RAW_BASE.replace("https://", f"https://{RAW_TOKEN}@", 1) if RAW_TOKEN else RAW_BASE
+    return f"{base}/{path}"
 
 
 def version_key(value):
@@ -111,7 +117,7 @@ def main():
 
         manifest.setdefault("update", {})
         if isinstance(manifest.get("update"), dict):
-            manifest["update"]["url"] = f"{RAW_BASE}/{rel_dir}/manifest.json"
+            manifest["update"]["url"] = raw_url(f"{rel_dir}/manifest.json")
         serialized = json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True).encode("utf-8")
         if write_if_changed(PLUGINS / pid / "manifest.json", serialized):
             changed.append(f"subs/idj/{rel_dir}/manifest.json")
@@ -126,7 +132,7 @@ def main():
                 unchanged += 1
 
         entry = dict(entry)
-        entry["manifest"] = f"{RAW_BASE}/{rel_dir}/manifest.json"
+        entry["manifest"] = raw_url(f"{rel_dir}/manifest.json")
         entry["version"] = manifest.get("version") or entry.get("version")
         if manifest.get("name"):
             entry["name"] = manifest["name"]
@@ -134,7 +140,7 @@ def main():
 
     mirrored = []
     for pid in order:
-        if pid in best and str(best[pid].get("manifest") or "").startswith(RAW_BASE):
+        if pid in best and (RAW_BASE in str(best[pid].get("manifest") or "")):
             mirrored.append(best[pid])
 
     index = {
