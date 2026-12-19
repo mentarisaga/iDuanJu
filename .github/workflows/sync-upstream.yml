@@ -1,0 +1,93 @@
+name: Sync upstream
+
+# 自动跟随上游 my-name-is-alan/iDuanJu 更新
+# 安全原则：只做“取回上游 + 变基合入 + 非强制推送”，绝不强推、绝不删除分支或标签。
+# 上游不可访问（删库、改名、私有化、API 异常）时直接跳过，本仓库保持最后一次同步的完整内容，功能不受影响。
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+env:
+  UPSTREAM_REPO: my-name-is-alan/iDuanJu
+  UPSTREAM_BRANCH: main
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 探测上游仓库是否可访问
+        id: probe
+        run: |
+          code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 25 \
+            -H 'Accept: application/vnd.github+json' \
+            -H 'User-Agent: iDuanJu-sync' \
+            "https://api.github.com/repos/${UPSTREAM_REPO}" || echo 000)
+          echo "upstream_http=${code}"
+          if [ "${code}" = "200" ]; then
+            echo "reachable=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "reachable=0" >> "$GITHUB_OUTPUT"
+            echo "::warning::上游不可访问（HTTP ${code}），本次跳过同步，本仓库内容保持不变"
+          fi
+
+      - name: 检出本仓库完整历史
+        if: steps.probe.outputs.reachable == '1'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 取回上游并合入
+        if: steps.probe.outputs.reachable == '1'
+        run: |
+          set -u
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git remote remove upstream >/dev/null 2>&1 || true
+          git remote add upstream "https://github.com/${UPSTREAM_REPO}.git"
+
+          if ! git fetch --no-tags upstream "${UPSTREAM_BRANCH}"; then
+            echo "::warning::拉取上游分支失败，本次跳过，本仓库内容保持不变"
+            exit 0
+          fi
+
+          UP="upstream/${UPSTREAM_BRANCH}"
+          echo "upstream_tip=$(git rev-parse "$UP")"
+          echo "local_tip=$(git rev-parse HEAD)"
+
+          if git merge-base --is-ancestor "$UP" HEAD; then
+            echo "已包含上游全部提交，无需合入"
+          else
+            if git rebase "$UP"; then
+              if git push origin "HEAD:${UPSTREAM_BRANCH}"; then
+                echo "已同步上游提交，当前 HEAD=$(git rev-parse --short HEAD)"
+              else
+                echo "::warning::推送被拒绝（可能上游改写历史），本仓库保持原状"
+              fi
+            else
+              git rebase --abort >/dev/null 2>&1 || true
+              echo "::warning::上游改动与本仓库自有提交冲突，已放弃本次自动合入，现有内容不受影响"
+            fi
+          fi
+
+          before=$(git tag | sort)
+          git fetch upstream --tags >/dev/null 2>&1 || true
+          after=$(git tag | sort)
+          comm -13 <(printf '%s\n' "$before") <(printf '%s\n' "$after") | while read -r t; do
+            [ -n "$t" ] || continue
+            if git push origin "refs/tags/$t" >/dev/null 2>&1; then
+              echo "已同步标签 $t"
+            else
+              echo "::warning::标签 $t 推送失败（已存在或冲突），跳过"
+            fi
+          done
+          echo "同步流程结束"
